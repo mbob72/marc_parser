@@ -1,0 +1,2 @@
+-- Только чтение. Единица: уникальные ЕХ
+SELECT 'rsl50_z30_full.dat' file,p.record_key key,'Z30_REC_KEY' key_name,p.reasons,i.source_line,i.fragment FROM import_04_12.bib_item_plan_items p JOIN import_04_12.item_records i ON i.run_id=p.source_run_id AND i.source_line=p.source_line AND i.fragment=p.fragment WHERE p.candidate_run_id='2a0a72eb-c272-40da-8b14-9ba3490a0f4c' AND cardinality(p.reasons)>0;

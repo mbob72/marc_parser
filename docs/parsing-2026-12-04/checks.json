@@ -1,0 +1,324 @@
+{
+  "collectedAt": "2026-12-06T14:20:49.424068+00:00",
+  "database": "abis-service-v3",
+  "readOnly": true,
+  "queries": {
+    "aut-diagnostics": {
+      "sql": "SELECT reason,count(*)::text references,count(DISTINCT bib_id)::text bibliographic_records FROM import_04_12.bib_auth_diagnostics WHERE run_id='0c9685fe-c911-4685-99e0-4098ed072c8d' GROUP BY reason ORDER BY reason",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "reason": "authority_reference_format",
+          "references": "4101",
+          "bibliographic_records": "3666"
+        }
+      ],
+      "elapsedSeconds": 0.094,
+      "sqlSha256": "19136f674ac2985cbbab0599966a0f97492b87c3d7483e717c1f8550ec5e42fa"
+    },
+    "bib-rejections": {
+      "sql": "SELECT library_code,rejection_code,rejection_reasons,count(*)::text rows FROM import_04_12.bib_records WHERE NOT accepted GROUP BY 1,2,3 ORDER BY 1,2,3",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "library_code": "RSL01",
+          "rejection_code": "empty_fields",
+          "rejection_reasons": [
+            "После исключения служебных полей массив MARC fields пуст"
+          ],
+          "rows": "313"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "parse",
+          "rejection_reasons": [
+            "Error: Aleph-запись должна содержать ровно одно поле LDR; найдено 0."
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "parse",
+          "rejection_reasons": [
+            "Error: Aleph-поле содержит неподдерживаемый маркер \"1\"."
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":13,\"tag\":\"500\",\"message\":\"Поле 500 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":16,\"tag\":\"246\",\"message\":\"Поле 246 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":17,\"tag\":\"246\",\"message\":\"Поле 246 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":6,\"tag\":\"245\",\"message\":\"Поле 245 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":8,\"tag\":\"110\",\"message\":\"Поле 110 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL01",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":9,\"tag\":\"242\",\"message\":\"Поле 242 не содержит кода подполя.\"}",
+            "{\"rule\":\"DF-G3\",\"fieldIndex\":14,\"tag\":\"500\",\"message\":\"Поле 500 не содержит кода подполя.\"}"
+          ],
+          "rows": "1"
+        },
+        {
+          "library_code": "RSL60",
+          "rejection_code": "validation_rejected",
+          "rejection_reasons": [
+            "{\"rule\":\"FMT\",\"fieldIndex\":0,\"tag\":\"FMT\",\"message\":\"Неизвестное значение FMT: \\\"HO\\\".\"}"
+          ],
+          "rows": "1"
+        }
+      ],
+      "elapsedSeconds": 61.666,
+      "sqlSha256": "e06b108755d05cb3d4ef9a57240c266e865f4bcebdf7b65f77c867790d46a5c3"
+    },
+    "items-deferred": {
+      "sql": "SELECT reasons,count(*)::text rows,count(DISTINCT item_id)::text unique_items FROM import_04_12.bib_item_plan_items WHERE candidate_run_id='2a0a72eb-c272-40da-8b14-9ba3490a0f4c' AND cardinality(reasons)>0 GROUP BY reasons ORDER BY reasons",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "reasons": [
+            "missing_usable_primary_relation"
+          ],
+          "rows": "56",
+          "unique_items": "56"
+        }
+      ],
+      "elapsedSeconds": 18.272,
+      "sqlSha256": "435390809ca8d5887d0adf7eaaf239d63ed1d8416e5468a164d3990e9dba53dc"
+    },
+    "links-deferred": {
+      "sql": "SELECT reasons,count(*)::text directed_relations FROM import_04_12.bib_item_plan_relations WHERE candidate_run_id='2a0a72eb-c272-40da-8b14-9ba3490a0f4c' AND cardinality(reasons)>0 GROUP BY reasons ORDER BY reasons",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "reasons": [
+            "attribute_conflict"
+          ],
+          "directed_relations": "808"
+        },
+        {
+          "reasons": [
+            "item_deferred"
+          ],
+          "directed_relations": "4"
+        },
+        {
+          "reasons": [
+            "pair_type_conflict",
+            "item_deferred"
+          ],
+          "directed_relations": "8"
+        }
+      ],
+      "elapsedSeconds": 26.908,
+      "sqlSha256": "0fe2cdb6a68ae0ff2ea3a35d4d1c86ff1a80a60b976df508f327d4e871ae121e"
+    },
+    "rel-problems": {
+      "sql": "SELECT selection_reasons,count(*)::text candidates FROM import_04_12.bib_item_candidates WHERE candidate_run_id='2a0a72eb-c272-40da-8b14-9ba3490a0f4c' AND target_type='REL' AND decision='rejected' AND NOT (cardinality(selection_reasons)=1 AND selection_reasons @> ARRAY['item_not_found']::text[]) GROUP BY selection_reasons ORDER BY selection_reasons",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "selection_reasons": [
+            "bib_not_found"
+          ],
+          "candidates": "2"
+        },
+        {
+          "selection_reasons": [
+            "bib_not_found",
+            "item_not_found",
+            "missing_primary_relation"
+          ],
+          "candidates": "419"
+        },
+        {
+          "selection_reasons": [
+            "bib_not_found",
+            "missing_primary_relation"
+          ],
+          "candidates": "144"
+        },
+        {
+          "selection_reasons": [
+            "multiple_primary_relations"
+          ],
+          "candidates": "3"
+        }
+      ],
+      "elapsedSeconds": 79.301,
+      "sqlSha256": "8d63ae7cf7d8a1a2138938ff440d8eb2615cd4ac4dfa6d4ac8512427eb94a11b"
+    },
+    "relation-types": {
+      "sql": "SELECT 'document_relations'::text table_name,lkr_type,count(*)::text rows FROM public_04_12.document_relations GROUP BY lkr_type UNION ALL SELECT 'item_relations',lkr_type,count(*)::text FROM public_04_12.item_relations GROUP BY lkr_type ORDER BY 1,2",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "table_name": "document_relations",
+          "lkr_type": "AUT",
+          "rows": "513551"
+        },
+        {
+          "table_name": "document_relations",
+          "lkr_type": "DN",
+          "rows": "5239080"
+        },
+        {
+          "table_name": "document_relations",
+          "lkr_type": "LNK",
+          "rows": "5240751"
+        },
+        {
+          "table_name": "document_relations",
+          "lkr_type": "PAR",
+          "rows": "2059614"
+        },
+        {
+          "table_name": "document_relations",
+          "lkr_type": "REL",
+          "rows": "19380739"
+        },
+        {
+          "table_name": "document_relations",
+          "lkr_type": "UP",
+          "rows": "5239080"
+        },
+        {
+          "table_name": "item_relations",
+          "lkr_type": "LNK",
+          "rows": "5240751"
+        },
+        {
+          "table_name": "item_relations",
+          "lkr_type": "REL",
+          "rows": "19380739"
+        }
+      ],
+      "elapsedSeconds": 20.197,
+      "sqlSha256": "ed1a0250407daba40aefe44517273e63ad835089aa4b2c77bef743712423df5e"
+    },
+    "status-gaps": {
+      "sql": "SELECT missing_store,missing_status,count(*)::text items FROM import_04_12.item_status_2411_mapping_gaps GROUP BY 1,2 ORDER BY 1,2",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "missing_store": false,
+          "missing_status": true,
+          "items": "21"
+        },
+        {
+          "missing_store": true,
+          "missing_status": false,
+          "items": "543797"
+        },
+        {
+          "missing_store": true,
+          "missing_status": true,
+          "items": "1"
+        }
+      ],
+      "elapsedSeconds": 0.15,
+      "sqlSha256": "56ce87377f3862e55e76d30e91301111ccdaec878bd16c0e7ee633300cf28fa5"
+    },
+    "z103-rejections": {
+      "sql": "SELECT run_id,reasons,count(*)::text rows FROM import_04_12.relation_records WHERE run_id IN ('ffa56504-47a9-40fc-8d94-afed5c7534ec','33abed76-4cf5-452c-9b58-ee2f9e99125b') AND final AND disposition='rejected' GROUP BY 1,2 ORDER BY 1,2",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "run_id": "33abed76-4cf5-452c-9b58-ee2f9e99125b",
+          "reasons": [
+            "invalid_utf8"
+          ],
+          "rows": "36"
+        },
+        {
+          "run_id": "33abed76-4cf5-452c-9b58-ee2f9e99125b",
+          "reasons": [
+            "source_address"
+          ],
+          "rows": "1"
+        },
+        {
+          "run_id": "ffa56504-47a9-40fc-8d94-afed5c7534ec",
+          "reasons": [
+            "invalid_utf8"
+          ],
+          "rows": "1646"
+        }
+      ],
+      "elapsedSeconds": 48.458,
+      "sqlSha256": "d067a4672c76fadc282423ffc02684066437320142db070e457da6a3aa119925"
+    },
+    "z30-rejections": {
+      "sql": "SELECT reasons,parse_error,count(*)::text rows FROM import_04_12.item_records WHERE run_id='93585f66-a92c-43b5-9e68-c9dc1a4501d8' AND final AND disposition='rejected' GROUP BY 1,2 ORDER BY 1,2",
+      "exit": 0,
+      "error": "",
+      "data": [
+        {
+          "reasons": [
+            "invalid_utf8"
+          ],
+          "parse_error": null,
+          "rows": "144"
+        },
+        {
+          "reasons": [
+            "invalid_z30"
+          ],
+          "parse_error": "expected 24 columns, got 25",
+          "rows": "120"
+        },
+        {
+          "reasons": [
+            "invalid_z30"
+          ],
+          "parse_error": "expected 24 columns, got 26",
+          "rows": "1"
+        }
+      ],
+      "elapsedSeconds": 28.174,
+      "sqlSha256": "f79e997bbd7ffbfc6a42dde3f79dd3e81a23690dfdb118559d5192a44edfc286"
+    }
+  }
+}

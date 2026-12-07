@@ -1,0 +1,241 @@
+{
+  "source": "ЕХ_261204.xlsx",
+  "sourceSha256": "ba3c3ab58ff28ac57e56a42ef2e48c0cd2c93afedd3fcb09b6a89df7077925ce",
+  "counts": {
+    "ПП": 11444,
+    "ПО": 10841,
+    "ALEPH": 33027,
+    "Aleph-2": 477
+  },
+  "rows": 55789,
+  "conflictingDuplicates": 12,
+  "compatibleDuplicates": 0,
+  "locationsToReview": 5,
+  "conflicts": [
+    {
+      "step": 5,
+      "barcode": "1500024658",
+      "rows": [
+        {
+          "row_no": 2233,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 8017,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "1500026176",
+      "rows": [
+        {
+          "row_no": 1753,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 6107,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "1500031604",
+      "rows": [
+        {
+          "row_no": 1554,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 4711,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "1500191004",
+      "rows": [
+        {
+          "row_no": 1799,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 6609,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "1501007890",
+      "rows": [
+        {
+          "row_no": 9264,
+          "status": "40",
+          "location": "RO-H => OG"
+        },
+        {
+          "row_no": 10764,
+          "status": "30",
+          "location": "RO-H => OG"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2004126304",
+      "rows": [
+        {
+          "row_no": 1099,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 4835,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2010139760",
+      "rows": [
+        {
+          "row_no": 3066,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 6957,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2020131021",
+      "rows": [
+        {
+          "row_no": 3064,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 7077,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2020203731",
+      "rows": [
+        {
+          "row_no": 3703,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 7611,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2022058044",
+      "rows": [
+        {
+          "row_no": 638,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 8088,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2022189806",
+      "rows": [
+        {
+          "row_no": 822,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 8172,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "barcode": "2022605430",
+      "rows": [
+        {
+          "row_no": 3861,
+          "status": "30",
+          "location": "GTI"
+        },
+        {
+          "row_no": 5955,
+          "status": "40",
+          "location": "GTI"
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "step": 5,
+      "row_no": 9674,
+      "barcode": "2020005854",
+      "location": "EX-L =>"
+    },
+    {
+      "step": 5,
+      "row_no": 10006,
+      "barcode": "1500192824",
+      "location": "EX-L =>"
+    },
+    {
+      "step": 5,
+      "row_no": 10038,
+      "barcode": "2020163124",
+      "location": "EX-R =>"
+    },
+    {
+      "step": 5,
+      "row_no": 10045,
+      "barcode": "2018470609",
+      "location": "EX-R =>"
+    },
+    {
+      "step": 5,
+      "row_no": 10069,
+      "barcode": "2018470619",
+      "location": "EX-R =>"
+    }
+  ],
+  "csvSha256": "0d87d37b441ccc3930bfee1df33065083005d935c4572384887a91f941dd1ae8"
+}

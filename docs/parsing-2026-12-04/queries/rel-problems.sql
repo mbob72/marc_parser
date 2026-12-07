@@ -1,0 +1,2 @@
+-- Только чтение; срез 04.12.2026. Комбинации причин не разделяются.
+SELECT selection_reasons,count(*)::text candidates FROM import_04_12.bib_item_candidates WHERE candidate_run_id='2a0a72eb-c272-40da-8b14-9ba3490a0f4c' AND target_type='REL' AND decision='rejected' AND NOT (cardinality(selection_reasons)=1 AND selection_reasons @> ARRAY['item_not_found']::text[]) GROUP BY selection_reasons ORDER BY selection_reasons;

@@ -1,0 +1,5139 @@
+{
+  "collectedAt": "2026-12-06T14:18:02.193149+00:00",
+  "server": "10.251.232.53",
+  "work": "/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12",
+  "artifacts": {
+    "work_04_12/state.json": {
+      "version": 1,
+      "snapshot": "2026-12-04",
+      "database": "abis-service-v3",
+      "target": "public_04_12",
+      "staging": "import_04_12",
+      "contentHashes": false,
+      "incremental": false,
+      "status": "completed",
+      "startedAt": "2026-12-05T05:28:16.220924+00:00",
+      "stages": [
+        {
+          "key": "boundary",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T05:28:16.232494+00:00",
+          "arguments": [
+            "/app/night/boundary.mjs",
+            "initialize"
+          ],
+          "finishedAt": "2026-12-05T05:28:16.497867+00:00",
+          "result": null
+        },
+        {
+          "key": "documents-target",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:28:16.499144+00:00",
+          "arguments": [
+            "--input-type=module",
+            "-e",
+            "import {loadEnvFile} from 'node:process';import {databaseClient} from '/app/dist/documents/database.js';import {ensurePublicationTarget} from '/app/dist/documents/publish-schema.js';import {initializeBibRecords} from '/app/dist/documents/stage.js';loadEnvFile('/run/db.env');const d=databaseClient();try{await d.connect();await initializeBibRecords(d);await ensurePublicationTarget(d,'public_04_12');}finally{await d.end();}"
+          ],
+          "finishedAt": "2026-12-05T05:28:16.764124+00:00",
+          "result": null
+        },
+        {
+          "key": "item-target",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T05:28:16.764650+00:00",
+          "arguments": [
+            "--input-type=module",
+            "-e",
+            "import {loadEnvFile} from 'node:process';import {databaseClient} from '/app/dist/connection.js';import {initializePlanLoadTarget} from '/app/dist/plan-load/initialize-target.js';loadEnvFile('/run/db.env');const d=databaseClient();try{await d.connect();await initializePlanLoadTarget(d,'public_04_12');}finally{await d.end();}"
+          ],
+          "finishedAt": "2026-12-05T05:28:17.029273+00:00",
+          "result": null
+        },
+        {
+          "key": "date-types",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T05:28:17.029903+00:00",
+          "arguments": [
+            "/app/night/boundary.mjs",
+            "date-types"
+          ],
+          "finishedAt": "2026-12-05T05:28:17.294677+00:00",
+          "result": null
+        },
+        {
+          "key": "authority-target",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T05:28:17.295244+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "initialize-target",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/authority-target.json",
+            "--profile",
+            "/work/profile.json",
+            "--preserve-tst11"
+          ],
+          "finishedAt": "2026-12-05T05:28:31.509865+00:00",
+          "result": "reports/authority-target.json"
+        },
+        {
+          "key": "bib-rsl01-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:28:31.511311+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl01_z00.dat",
+            "--library",
+            "RSL01",
+            "--output",
+            "/work/bib-rsl01"
+          ],
+          "finishedAt": "2026-12-05T06:10:53.880134+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-rsl02-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:28:31.511750+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl02_z00.dat",
+            "--library",
+            "RSL02",
+            "--output",
+            "/work/bib-rsl02"
+          ],
+          "finishedAt": "2026-12-05T05:28:32.629178+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-rsl03-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:28:32.629829+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl03_z00.dat",
+            "--library",
+            "RSL03",
+            "--output",
+            "/work/bib-rsl03"
+          ],
+          "finishedAt": "2026-12-05T05:33:19.012770+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-rsl06-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:33:19.013493+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl06_z00.dat",
+            "--library",
+            "RSL06",
+            "--output",
+            "/work/bib-rsl06"
+          ],
+          "finishedAt": "2026-12-05T05:33:35.714724+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-rsl07-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:33:35.715490+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl07_z00.dat",
+            "--library",
+            "RSL07",
+            "--output",
+            "/work/bib-rsl07"
+          ],
+          "finishedAt": "2026-12-05T05:33:53.518367+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-rsl60-prepare",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T05:33:53.519401+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl60_z00.dat",
+            "--library",
+            "RSL60",
+            "--output",
+            "/work/bib-rsl60"
+          ],
+          "finishedAt": "2026-12-05T05:33:59.349377+00:00",
+          "result": null
+        },
+        {
+          "key": "auth-rsl10-prepare",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T05:33:59.350359+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "authorities-prepare",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-prepare.json",
+            "--input",
+            "/source/rsl10_z00.dat",
+            "--library",
+            "RSL10",
+            "--identity-policy",
+            "numeric001",
+            "--output",
+            "/work/auth-rsl10"
+          ],
+          "finishedAt": "2026-12-05T05:34:32.245003+00:00",
+          "result": "reports/auth-rsl10-prepare.json"
+        },
+        {
+          "key": "auth-rsl11-prepare",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T05:34:32.245661+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "authorities-prepare",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-prepare.json",
+            "--input",
+            "/source/rsl11_z00.dat",
+            "--library",
+            "RSL11",
+            "--identity-policy",
+            "rsl11-nafpn",
+            "--output",
+            "/work/auth-rsl11"
+          ],
+          "finishedAt": "2026-12-05T05:35:27.643054+00:00",
+          "result": "reports/auth-rsl11-prepare.json"
+        },
+        {
+          "key": "z30",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T05:35:27.643657+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl50_z30_full.dat",
+            "--kind",
+            "z30",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+            "--report",
+            "/work/reports/z30.json"
+          ],
+          "finishedAt": "2026-12-05T05:54:50.590456+00:00",
+          "result": "reports/z30.json"
+        },
+        {
+          "key": "z103-bib",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T05:54:50.598754+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl01_z103.dat",
+            "--kind",
+            "z103-11",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+            "--report",
+            "/work/reports/z103-bib.json"
+          ],
+          "finishedAt": "2026-12-05T06:22:24.026001+00:00",
+          "result": "reports/z103-bib.json"
+        },
+        {
+          "key": "z103-adm",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T06:10:53.887647+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "prepare",
+            "--input",
+            "/source/rsl50_z103.dat",
+            "--kind",
+            "z103-11",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+            "--report",
+            "/work/reports/z103-adm.json"
+          ],
+          "finishedAt": "2026-12-05T06:41:04.760132+00:00",
+          "result": "reports/z103-adm.json"
+        },
+        {
+          "key": "bib-stage",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T06:41:04.775659+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "stage",
+            "--input",
+            "/work/bib-stage.json",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/bib-stage.ndjson"
+          ],
+          "finishedAt": "2026-12-05T07:28:41.784851+00:00",
+          "result": null
+        },
+        {
+          "key": "bib-publish",
+          "status": "completed",
+          "image": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+          "startedAt": "2026-12-05T07:28:41.792651+00:00",
+          "arguments": [
+            "/app/dist/documents-cli.js",
+            "publish",
+            "--target-schema",
+            "public_04_12",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+            "--report",
+            "/work/reports/bib-publish.ndjson"
+          ],
+          "finishedAt": "2026-12-05T08:00:30.727653+00:00",
+          "result": null
+        },
+        {
+          "key": "item-identities",
+          "status": "completed",
+          "image": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+          "startedAt": "2026-12-05T08:00:30.751134+00:00",
+          "arguments": [
+            "/app/scripts/migrations/item-records-identities.mjs"
+          ],
+          "finishedAt": "2026-12-05T08:07:11.994587+00:00",
+          "result": null
+        },
+        {
+          "key": "auth-rsl10-stage",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:07:12.013986+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "stage",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-stage.json",
+            "--input",
+            "/work/auth-rsl10",
+            "--profile",
+            "/work/profile.json"
+          ],
+          "finishedAt": "2026-12-05T08:08:26.484018+00:00",
+          "result": "reports/auth-rsl10-stage.json"
+        },
+        {
+          "key": "auth-rsl10-analyze",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:08:26.487198+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "analyze",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-analyze.json",
+            "--id",
+            "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+            "--report-directory",
+            "/work/reports/auth-rsl10-analysis"
+          ],
+          "finishedAt": "2026-12-05T08:10:03.493418+00:00",
+          "result": "reports/auth-rsl10-analyze.json"
+        },
+        {
+          "key": "auth-rsl10-dry-run",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:10:03.497704+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "dry-run",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-dry-run.json",
+            "--id",
+            "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+            "--approval",
+            "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9"
+          ],
+          "finishedAt": "2026-12-05T08:14:21.660413+00:00",
+          "result": "reports/auth-rsl10-dry-run.json"
+        },
+        {
+          "key": "auth-rsl10-apply",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:14:21.661900+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "apply",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-apply.json",
+            "--id",
+            "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+            "--approval",
+            "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9"
+          ],
+          "finishedAt": "2026-12-05T08:18:35.109988+00:00",
+          "result": "reports/auth-rsl10-apply.json"
+        },
+        {
+          "key": "auth-rsl10-verify",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:18:35.111084+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "verify",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl10-verify.json",
+            "--id",
+            "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6"
+          ],
+          "finishedAt": "2026-12-05T08:20:27.606963+00:00",
+          "result": "reports/auth-rsl10-verify.json"
+        },
+        {
+          "key": "auth-rsl11-stage",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:20:27.607827+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "stage",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-stage.json",
+            "--input",
+            "/work/auth-rsl11",
+            "--profile",
+            "/work/profile.json"
+          ],
+          "finishedAt": "2026-12-05T08:22:32.887509+00:00",
+          "result": "reports/auth-rsl11-stage.json"
+        },
+        {
+          "key": "auth-rsl11-analyze",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:22:32.888214+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "analyze",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-analyze.json",
+            "--id",
+            "8eb2de96-ceab-466e-8388-0c208156c99c",
+            "--report-directory",
+            "/work/reports/auth-rsl11-analysis"
+          ],
+          "finishedAt": "2026-12-05T08:25:10.896498+00:00",
+          "result": "reports/auth-rsl11-analyze.json"
+        },
+        {
+          "key": "auth-rsl11-dry-run",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:25:10.897284+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "dry-run",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-dry-run.json",
+            "--id",
+            "8eb2de96-ceab-466e-8388-0c208156c99c",
+            "--approval",
+            "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1"
+          ],
+          "finishedAt": "2026-12-05T08:32:29.813345+00:00",
+          "result": "reports/auth-rsl11-dry-run.json"
+        },
+        {
+          "key": "auth-rsl11-apply",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:32:29.814561+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "apply",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-apply.json",
+            "--id",
+            "8eb2de96-ceab-466e-8388-0c208156c99c",
+            "--approval",
+            "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1"
+          ],
+          "finishedAt": "2026-12-05T08:39:51.140978+00:00",
+          "result": "reports/auth-rsl11-apply.json"
+        },
+        {
+          "key": "auth-rsl11-verify",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:39:51.141822+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "verify",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/auth-rsl11-verify.json",
+            "--id",
+            "8eb2de96-ceab-466e-8388-0c208156c99c"
+          ],
+          "finishedAt": "2026-12-05T08:43:03.990447+00:00",
+          "result": "reports/auth-rsl11-verify.json"
+        },
+        {
+          "key": "authority-sequence",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:43:03.991938+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "initialize-target",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/authority-sequence.json",
+            "--profile",
+            "/work/profile.json"
+          ],
+          "finishedAt": "2026-12-05T08:43:04.358547+00:00",
+          "result": "reports/authority-sequence.json"
+        },
+        {
+          "key": "aut-extract",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T08:43:04.360984+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "relations-from-import",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-extract.json",
+            "--profile",
+            "/work/profile.json",
+            "--libraries",
+            "RSL01,RSL03,RSL06,RSL07",
+            "--bib-source",
+            "RSL01:6808c861c63dc2aa2e821e3b8431522598528dc5389f54a94cd05439f649bb4f",
+            "--bib-source",
+            "RSL03:c03a03eb392af18d9fb98e35c0f8173b35cdc675a935dd3371fd0e0f6a79789e",
+            "--bib-source",
+            "RSL06:8937738cc5aa7609b37864abffb79a880d2b046d5adc49fad80252634f30a055",
+            "--bib-source",
+            "RSL07:bc3dbe9229eaaf430ac9dcb37d438b97a094b2c7b15ab248c702a06f73858bd1"
+          ],
+          "finishedAt": "2026-12-05T09:16:27.416060+00:00",
+          "result": "reports/aut-extract.json",
+          "adopted": true
+        },
+        {
+          "key": "rel-lnk",
+          "status": "completed",
+          "image": "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+          "startedAt": "2026-12-05T08:59:01.633385+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "rel-lnk-parallel",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+            "--workers",
+            "4",
+            "--scratch-prefix",
+            "exbench_p0412",
+            "--items-run",
+            "93585f66-a92c-43b5-9e68-c9dc1a4501d8",
+            "--relations-run",
+            "ffa56504-47a9-40fc-8d94-afed5c7534ec",
+            "--relations-run",
+            "33abed76-4cf5-452c-9b58-ee2f9e99125b",
+            "--bib-source",
+            "6808c861c63dc2aa2e821e3b8431522598528dc5389f54a94cd05439f649bb4f",
+            "--bib-source",
+            "039afc89d9fe7b3c6ec638124faee80d4ae3887bbe3e702291f70cc2f1ca8537",
+            "--bib-source",
+            "c03a03eb392af18d9fb98e35c0f8173b35cdc675a935dd3371fd0e0f6a79789e",
+            "--bib-source",
+            "8937738cc5aa7609b37864abffb79a880d2b046d5adc49fad80252634f30a055",
+            "--bib-source",
+            "bc3dbe9229eaaf430ac9dcb37d438b97a094b2c7b15ab248c702a06f73858bd1",
+            "--report",
+            "/work/reports/rel-parallel_04_12.json"
+          ],
+          "finishedAt": "2026-12-05T16:42:24.413190+00:00",
+          "result": "reports/rel-parallel_04_12.json",
+          "adopted": true
+        },
+        {
+          "key": "aut-analyze",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T09:16:27.428753+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "analyze",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-analyze.json",
+            "--id",
+            "0c9685fe-c911-4685-99e0-4098ed072c8d",
+            "--report-directory",
+            "/work/reports/aut-analysis"
+          ],
+          "finishedAt": "2026-12-05T09:28:10.236962+00:00",
+          "result": "reports/aut-analyze.json"
+        },
+        {
+          "key": "aut-quarantine-missing",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T09:28:10.253122+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "relations-quarantine-missing",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-quarantine-missing.json",
+            "--id",
+            "0c9685fe-c911-4685-99e0-4098ed072c8d"
+          ],
+          "finishedAt": "2026-12-05T09:28:37.398994+00:00",
+          "result": "reports/aut-quarantine-missing.json"
+        },
+        {
+          "key": "aut-eligible-analyze",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T09:28:37.410086+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "analyze",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-eligible-analyze.json",
+            "--id",
+            "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+            "--report-directory",
+            "/work/reports/aut-eligible-analysis"
+          ],
+          "finishedAt": "2026-12-05T09:39:40.309189+00:00",
+          "result": "reports/aut-eligible-analyze.json"
+        },
+        {
+          "key": "aut-eligible-dry-run",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T09:39:40.326593+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "dry-run",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-eligible-dry-run.json",
+            "--id",
+            "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+            "--approval",
+            "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6"
+          ],
+          "finishedAt": "2026-12-05T10:04:21.601524+00:00",
+          "result": "reports/aut-eligible-dry-run.json"
+        },
+        {
+          "key": "aut-eligible-apply",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T10:04:21.620715+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "apply",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-eligible-apply.json",
+            "--id",
+            "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+            "--approval",
+            "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6"
+          ],
+          "finishedAt": "2026-12-05T10:29:12.811221+00:00",
+          "result": "reports/aut-eligible-apply.json"
+        },
+        {
+          "key": "aut-eligible-verify",
+          "status": "completed",
+          "image": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+          "startedAt": "2026-12-05T10:29:12.830537+00:00",
+          "arguments": [
+            "/app/src/import-cli.js",
+            "verify",
+            "--env",
+            "/run/db.env",
+            "--report",
+            "/work/reports/aut-eligible-verify.json",
+            "--id",
+            "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10"
+          ],
+          "finishedAt": "2026-12-05T10:40:51.866537+00:00",
+          "result": "reports/aut-eligible-verify.json"
+        },
+        {
+          "key": "bib-bib",
+          "status": "completed",
+          "image": "sha256:8fadcdd9532e49d729fc424f93fd4077e77f782104bff51f6687eb3c5c4a1145",
+          "startedAt": "2026-12-05T16:42:24.453402+00:00",
+          "arguments": [
+            "/app/dist/import-cli.js",
+            "stored-run",
+            "--plan",
+            "/work/bib-bib.json",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:8fadcdd9532e49d729fc424f93fd4077e77f782104bff51f6687eb3c5c4a1145",
+            "--report",
+            "/work/reports/bib-bib.json"
+          ],
+          "finishedAt": "2026-12-05T17:34:59.319075+00:00",
+          "result": "reports/bib-bib.json"
+        },
+        {
+          "key": "relation-plan",
+          "status": "completed",
+          "image": "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+          "startedAt": "2026-12-05T17:34:59.368732+00:00",
+          "arguments": [
+            "--import",
+            "/app/night/plan-recovery.mjs",
+            "/app/dist/pipeline-cli.js",
+            "relation-plan",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+            "--candidate-run",
+            "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "--target-schema",
+            "public_04_12",
+            "--workers",
+            "4",
+            "--conflict-policy",
+            "approved-null-defer-v1",
+            "--report",
+            "/work/reports/relation-plan.json"
+          ],
+          "finishedAt": "2026-12-06T00:52:16.852841+00:00",
+          "result": "reports/relation-plan.json"
+        },
+        {
+          "key": "plan-load",
+          "status": "failed",
+          "image": "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+          "startedAt": "2026-12-06T00:52:16.897843+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "plan-load",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+            "--candidate-run",
+            "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "--target-schema",
+            "public_04_12",
+            "--parallel-parts",
+            "4",
+            "--initialize-target",
+            "--report",
+            "/work/reports/plan-load.json"
+          ],
+          "error": "Command '['docker', 'run', '--rm', '--init', '--network', 'host', '--name', 'abis-0412-plan-load', '--user', '1002:1003', '--workdir', '/app', '--cpus', '4', '--memory', '1536m', '--memory-swap', '2g', '-e', 'SOURCE_CONTENT_HASHES=false', '-e', 'CHECK_ITEM_STATUSES=false', '-e', 'ALLOW_PUBLIC_SNAPSHOT=false', '-e', 'PARALLEL_SOURCE_PREPARE=true', '-e', 'NODE_OPTIONS=--max-old-space-size=384', '-e', 'PGOPTIONS=-c work_mem=32MB -c max_parallel_workers_per_gather=0 -c jit=off -c client_connection_check_interval=10000', '-e', 'LOGICAL_SOURCE_SCHEMA=public_04_12', '-e', 'LOGICAL_TARGET_SUFFIX=_04_12', '-v', '/mnt/rsl-catalog-data/RECORDS-AlephSeq/2026-12-04:/source:ro', '-v', '/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12:/work', '-v', '/home/bobryshevmy/ex-parser/db.env:/run/db.env:ro', '-v', '/var/run/postgresql:/var/run/postgresql:ro', '--entrypoint', 'node', 'sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f', '/app/dist/pipeline-cli.js', 'plan-load', '--env', '/run/db.env', '--image', 'sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f', '--candidate-run', '2a0a72eb-c272-40da-8b14-9ba3490a0f4c', '--target-schema', 'public_04_12', '--parallel-parts', '4', '--initialize-target', '--report', '/work/reports/plan-load.json']' returned non-zero exit status 1.",
+          "finishedAt": "2026-12-06T00:52:17.448388+00:00"
+        },
+        {
+          "key": "plan-load",
+          "status": "failed",
+          "image": "sha256:0b02d24101541b67e593268ad16e89b7c8713dc0e1c96d83347383b0bf701443",
+          "startedAt": "2026-12-06T07:59:06.174376+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "plan-load",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:0b02d24101541b67e593268ad16e89b7c8713dc0e1c96d83347383b0bf701443",
+            "--candidate-run",
+            "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "--target-schema",
+            "public_04_12",
+            "--parallel-parts",
+            "4",
+            "--initialize-target",
+            "--report",
+            "/work/reports/plan-load.json"
+          ],
+          "error": "Command '['docker', 'run', '--rm', '--init', '--network', 'host', '--name', 'abis-0412-plan-load', '--user', '1002:1003', '--workdir', '/app', '--cpus', '4', '--memory', '1536m', '--memory-swap', '2g', '-e', 'SOURCE_CONTENT_HASHES=false', '-e', 'CHECK_ITEM_STATUSES=false', '-e', 'ALLOW_PUBLIC_SNAPSHOT=false', '-e', 'PARALLEL_SOURCE_PREPARE=true', '-e', 'NODE_OPTIONS=--max-old-space-size=384', '-e', 'PGOPTIONS=-c work_mem=32MB -c max_parallel_workers_per_gather=0 -c jit=off -c client_connection_check_interval=10000', '-e', 'LOGICAL_SOURCE_SCHEMA=public_04_12', '-e', 'LOGICAL_TARGET_SUFFIX=_04_12', '-v', '/mnt/rsl-catalog-data/RECORDS-AlephSeq/2026-12-04:/source:ro', '-v', '/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12:/work', '-v', '/home/bobryshevmy/ex-parser/db.env:/run/db.env:ro', '-v', '/var/run/postgresql:/var/run/postgresql:ro', '--entrypoint', 'node', 'sha256:0b02d24101541b67e593268ad16e89b7c8713dc0e1c96d83347383b0bf701443', '/app/dist/pipeline-cli.js', 'plan-load', '--env', '/run/db.env', '--image', 'sha256:0b02d24101541b67e593268ad16e89b7c8713dc0e1c96d83347383b0bf701443', '--candidate-run', '2a0a72eb-c272-40da-8b14-9ba3490a0f4c', '--target-schema', 'public_04_12', '--parallel-parts', '4', '--initialize-target', '--report', '/work/reports/plan-load.json']' returned non-zero exit status 1.",
+          "finishedAt": "2026-12-06T08:02:13.518737+00:00"
+        },
+        {
+          "key": "plan-load",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T08:16:30.985855+00:00",
+          "arguments": [
+            "/app/dist/pipeline-cli.js",
+            "plan-load",
+            "--env",
+            "/run/db.env",
+            "--image",
+            "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "--candidate-run",
+            "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "--target-schema",
+            "public_04_12",
+            "--parallel-parts",
+            "4",
+            "--initialize-target",
+            "--report",
+            "/work/reports/plan-load.json"
+          ],
+          "finishedAt": "2026-12-06T09:19:47.263220+00:00",
+          "result": "reports/plan-load.json"
+        },
+        {
+          "key": "public-verify",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T09:19:47.294372+00:00",
+          "arguments": [
+            "/app/night/boundary.mjs",
+            "finish"
+          ],
+          "finishedAt": "2026-12-06T09:20:14.458599+00:00",
+          "result": null
+        },
+        {
+          "key": "item-status",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T09:20:14.461522+00:00",
+          "arguments": [
+            "-X",
+            "-w",
+            "-v",
+            "ON_ERROR_STOP=1",
+            "-v",
+            "apply=true",
+            "-v",
+            "candidate_run=2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "-f",
+            "/app/night/status.sql"
+          ],
+          "finishedAt": "2026-12-06T09:55:33.831918+00:00",
+          "result": null
+        },
+        {
+          "key": "tenant-check",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T09:55:33.861001+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/logical/scripts/create-logical-databases.mjs",
+            "check",
+            "--tenant",
+            "all"
+          ],
+          "finishedAt": "2026-12-06T09:55:34.348618+00:00",
+          "result": null
+        },
+        {
+          "key": "tenant-ddl",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T09:55:34.349641+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/logical/scripts/create-logical-databases.mjs",
+            "apply",
+            "--tenant",
+            "all"
+          ],
+          "finishedAt": "2026-12-06T09:55:34.718014+00:00",
+          "result": null
+        },
+        {
+          "key": "tenant-copy",
+          "status": "completed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T09:55:34.719322+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/logical/scripts/copy-logical-databases.mjs",
+            "apply",
+            "--report",
+            "/work/reports/tenant-copy.json"
+          ],
+          "finishedAt": "2026-12-06T10:20:47.054143+00:00",
+          "result": null
+        },
+        {
+          "key": "final-transform",
+          "status": "failed",
+          "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+          "startedAt": "2026-12-06T10:20:47.108059+00:00",
+          "arguments": [
+            "/app/night/final-transform.mjs"
+          ],
+          "error": "Command '['docker', 'run', '--rm', '--init', '--network', 'host', '--name', 'abis-0412-final-transform', '--user', '1002:1003', '--workdir', '/app', '--cpus', '4', '--memory', '768m', '--memory-swap', '2g', '-e', 'SOURCE_CONTENT_HASHES=false', '-e', 'CHECK_ITEM_STATUSES=false', '-e', 'ALLOW_PUBLIC_SNAPSHOT=false', '-e', 'PARALLEL_SOURCE_PREPARE=true', '-e', 'NODE_OPTIONS=--max-old-space-size=384', '-e', 'PGOPTIONS=-c work_mem=32MB -c max_parallel_workers_per_gather=0 -c jit=off -c client_connection_check_interval=10000', '-e', 'LOGICAL_SOURCE_SCHEMA=public_04_12', '-e', 'LOGICAL_TARGET_SUFFIX=_04_12', '-v', '/mnt/rsl-catalog-data/RECORDS-AlephSeq/2026-12-04:/source:ro', '-v', '/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12:/work', '-v', '/home/bobryshevmy/ex-parser/db.env:/run/db.env:ro', '-v', '/var/run/postgresql:/var/run/postgresql:ro', '--entrypoint', 'node', 'sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a', '/app/night/final-transform.mjs']' returned non-zero exit status 1.",
+          "finishedAt": "2026-12-06T10:21:58.443366+00:00"
+        },
+        {
+          "key": "tenant-fast-final-transform",
+          "status": "completed",
+          "image": "sha256:9655c45c8ac710c1a8a4bfae7d5d0f1f3709c641f4f0d087f23c17dc7699f8fc",
+          "startedAt": "2026-12-06T11:04:32.005925+00:00",
+          "arguments": [
+            "/app/night/tenant-finals-fast_04_12.mjs",
+            "apply"
+          ],
+          "finishedAt": "2026-12-06T11:22:05.988730+00:00",
+          "result": "reports/tenant-fast-apply_04_12.json"
+        },
+        {
+          "key": "tenant-compute",
+          "status": "interrupted",
+          "image": "sha256:9655c45c8ac710c1a8a4bfae7d5d0f1f3709c641f4f0d087f23c17dc7699f8fc",
+          "startedAt": "2026-12-06T11:22:06.006301+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/logical/scripts/compute-four.mjs",
+            "all",
+            "/work/compute"
+          ],
+          "finishedAt": "2026-12-06T13:47:03.665325+00:00",
+          "reason": "Repeated full scans replaced by partial index; RSL03 transaction rolled back, prepared descriptions retained"
+        },
+        {
+          "key": "tenant-compute-small",
+          "status": "completed",
+          "image": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+          "startedAt": "2026-12-06T13:47:03.666517+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/night/resume-lkr-small_04_12.mjs"
+          ],
+          "finishedAt": "2026-12-06T13:48:15.763099+00:00",
+          "result": null
+        },
+        {
+          "key": "tenant-verify",
+          "status": "completed",
+          "image": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+          "startedAt": "2026-12-06T13:48:15.766332+00:00",
+          "arguments": [
+            "--env-file=/run/db.env",
+            "/app/logical/scripts/verify-columns-2411.mjs"
+          ],
+          "finishedAt": "2026-12-06T13:48:16.082737+00:00",
+          "result": null
+        },
+        {
+          "key": "tenant-fast-final-verify",
+          "status": "completed",
+          "image": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+          "startedAt": "2026-12-06T13:48:16.083947+00:00",
+          "arguments": [
+            "/app/night/tenant-finals-fast_04_12.mjs",
+            "verify"
+          ],
+          "finishedAt": "2026-12-06T13:58:33.009526+00:00",
+          "result": "reports/tenant-fast-verify_04_12.json"
+        },
+        {
+          "key": "tenant-status-verify",
+          "status": "completed",
+          "image": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+          "startedAt": "2026-12-06T13:58:33.024670+00:00",
+          "arguments": [
+            "/app/night/tenant-status-final_04_12.mjs",
+            "verify"
+          ],
+          "finishedAt": "2026-12-06T14:02:39.770049+00:00",
+          "result": "reports/tenant-status-verify.json"
+        }
+      ],
+      "activeStages": [],
+      "images": {
+        "holdings": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+        "documents": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+        "auth": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+        "bib": "sha256:8fadcdd9532e49d729fc424f93fd4077e77f782104bff51f6687eb3c5c4a1145"
+      },
+      "currentStage": null,
+      "parallelAdoptionAt": "2026-12-05T09:00:45.803350+00:00",
+      "resumedAt": "2026-12-06T13:47:03.665630+00:00",
+      "finalStrategy": "tenant-only-four-sql-workers",
+      "short008": "pad-pipe-to-40-user-approved",
+      "finishedAt": "2026-12-06T14:02:39.773198+00:00"
+    },
+    "work_04_12/source-manifest.json": [
+      {
+        "file": "rsl01_z00.dat",
+        "bytes": 23209886611,
+        "mtime_ns": 1796409675953135400
+      },
+      {
+        "file": "rsl02_z00.dat",
+        "bytes": 24827741,
+        "mtime_ns": 1796409677640651800
+      },
+      {
+        "file": "rsl03_z00.dat",
+        "bytes": 2364441807,
+        "mtime_ns": 1796409747567305700
+      },
+      {
+        "file": "rsl06_z00.dat",
+        "bytes": 137519583,
+        "mtime_ns": 1796409759379829500
+      },
+      {
+        "file": "rsl07_z00.dat",
+        "bytes": 181630961,
+        "mtime_ns": 1796409753864197900
+      },
+      {
+        "file": "rsl10_z00.dat",
+        "bytes": 177076516,
+        "mtime_ns": 1796409765520478600
+      },
+      {
+        "file": "rsl11_z00.dat",
+        "bytes": 341987131,
+        "mtime_ns": 1796409777004878500
+      },
+      {
+        "file": "rsl60_z00.dat",
+        "bytes": 160712033,
+        "mtime_ns": 1796409782504878500
+      },
+      {
+        "file": "rsl50_z30_full.dat",
+        "bytes": 3585635972,
+        "mtime_ns": 1796409883661356000
+      },
+      {
+        "file": "rsl01_z103.dat",
+        "bytes": 4717743582,
+        "mtime_ns": 1796410024302312300
+      },
+      {
+        "file": "rsl50_z103.dat",
+        "bytes": 2415612372,
+        "mtime_ns": 1796410113161867200
+      }
+    ],
+    "work_04_12/profile.json": {
+      "version": 1,
+      "bibliographic": {
+        "RSL01": "public_04_12",
+        "RSL02": "public_04_12",
+        "RSL03": "public_04_12",
+        "RSL06": "public_04_12",
+        "RSL07": "public_04_12"
+      },
+      "authority": {
+        "RSL10": "public_04_12",
+        "RSL11": "public_04_12",
+        "TST11": "public_04_12"
+      }
+    },
+    "work_04_12/bib-rsl01/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL01",
+      "archiveSha256": "6808c861c63dc2aa2e821e3b8431522598528dc5389f54a94cd05439f649bb4f",
+      "input": "/source/rsl01_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 15861965,
+        "deleted": 640405,
+        "parsingErrors": 2,
+        "validationRecords": 6,
+        "rejected": 6,
+        "exported": 15221552
+      }
+    },
+    "work_04_12/bib-rsl02/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL02",
+      "archiveSha256": "039afc89d9fe7b3c6ec638124faee80d4ae3887bbe3e702291f70cc2f1ca8537",
+      "input": "/source/rsl02_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 37028,
+        "deleted": 37028,
+        "parsingErrors": 0,
+        "validationRecords": 0,
+        "rejected": 0,
+        "exported": 0
+      }
+    },
+    "work_04_12/bib-rsl03/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL03",
+      "archiveSha256": "c03a03eb392af18d9fb98e35c0f8173b35cdc675a935dd3371fd0e0f6a79789e",
+      "input": "/source/rsl03_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 1793758,
+        "deleted": 12870,
+        "parsingErrors": 0,
+        "validationRecords": 0,
+        "rejected": 0,
+        "exported": 1780888
+      }
+    },
+    "work_04_12/bib-rsl06/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL06",
+      "archiveSha256": "8937738cc5aa7609b37864abffb79a880d2b046d5adc49fad80252634f30a055",
+      "input": "/source/rsl06_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 155250,
+        "deleted": 9540,
+        "parsingErrors": 0,
+        "validationRecords": 0,
+        "rejected": 0,
+        "exported": 145710
+      }
+    },
+    "work_04_12/bib-rsl07/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL07",
+      "archiveSha256": "bc3dbe9229eaaf430ac9dcb37d438b97a094b2c7b15ab248c702a06f73858bd1",
+      "input": "/source/rsl07_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 525689,
+        "deleted": 419164,
+        "parsingErrors": 0,
+        "validationRecords": 0,
+        "rejected": 0,
+        "exported": 106525
+      }
+    },
+    "work_04_12/bib-rsl60/manifest.json": {
+      "version": 1,
+      "complete": true,
+      "sample": false,
+      "libraryCode": "RSL60",
+      "archiveSha256": "971964d12a8875c6fb3a8fc8868a0c45412b3bbd773552922a42f997570798c7",
+      "input": "/source/rsl60_z00.dat",
+      "parserVersion": "0.1.3",
+      "encoding": "utf-8",
+      "inputFormat": "aleph-sequential",
+      "validationPolicy": "reject",
+      "counts": {
+        "processed": 356984,
+        "deleted": 356983,
+        "parsingErrors": 0,
+        "validationRecords": 1,
+        "rejected": 1,
+        "exported": 0
+      }
+    },
+    "work_04_12/auth-rsl10/manifest.json": {
+      "version": 1,
+      "kind": "abis-authorities",
+      "complete": true,
+      "limited": false,
+      "library": "RSL10",
+      "identityPolicy": "numeric001",
+      "missingFormatPolicy": "reject",
+      "input": "/source/rsl10_z00.dat",
+      "inputSha256": "f00eadca52316f26af69144b4e1a76e1e61db301da40224f44e4da1affe24991",
+      "inputBytes": 177076516,
+      "counts": {
+        "processed": 277939,
+        "deleted": 78748,
+        "rejected": 0,
+        "exported": 199191,
+        "duplicates": 0,
+        "conflicts": 0,
+        "normalizedFormat": 0
+      },
+      "startedAt": "2026-12-05T05:33:59.990Z",
+      "file": "authorities.ndjson.gz",
+      "sha256": "b03886e9e613ae48e2a967a26be6ac4b800f4ec8c0678eb4aad99acf454877ac",
+      "ready": true,
+      "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finishedAt": "2026-12-05T05:34:32.150Z"
+    },
+    "work_04_12/auth-rsl11/manifest.json": {
+      "version": 1,
+      "kind": "abis-authorities",
+      "complete": true,
+      "limited": false,
+      "library": "RSL11",
+      "identityPolicy": "rsl11-nafpn",
+      "missingFormatPolicy": "reject",
+      "input": "/source/rsl11_z00.dat",
+      "inputSha256": "2916e68b98d9cb9796b8bb2a9dfed6f8e6c953026379074496fa9fdd6239aa8c",
+      "inputBytes": 341987131,
+      "counts": {
+        "processed": 347158,
+        "deleted": 3703,
+        "rejected": 3,
+        "exported": 343452,
+        "duplicates": 0,
+        "conflicts": 0,
+        "normalizedFormat": 0
+      },
+      "startedAt": "2026-12-05T05:34:33.392Z",
+      "file": "authorities.ndjson.gz",
+      "sha256": "8624ff2c8eebf6f334705b7013233ef9db586c3b44fdc10a2d52a15ab83a0612",
+      "ready": true,
+      "diagnosticsSha256": "b33d4888e5405b241d435232f00887306f59a34c207d2c92170c9015a7910da9",
+      "finishedAt": "2026-12-05T05:35:27.554Z"
+    },
+    "work_04_12/reports/aut-analyze.json": {
+      "id": "0c9685fe-c911-4685-99e0-4098ed072c8d",
+      "kind": "relations",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 513684,
+        "candidates": 513551,
+        "blocked": 133,
+        "missingBib": 0,
+        "missingAut": 133,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 0,
+        "insertForward": 513551,
+        "insertReverse": 513551,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": false,
+      "approvalSha256": "2489fb3155a4cb30ebc47533514278d07993f425f451c175451ff5351618713f",
+      "checkedAt": "2026-12-05T09:28:09.849Z"
+    },
+    "work_04_12/reports/aut-eligible-analyze.json": {
+      "id": "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+      "kind": "relations",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 513551,
+        "candidates": 513551,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 0,
+        "insertForward": 513551,
+        "insertReverse": 513551,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6",
+      "checkedAt": "2026-12-05T09:39:39.912Z"
+    },
+    "work_04_12/reports/aut-eligible-apply.json": {
+      "id": "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+      "kind": "relations",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 513551,
+        "candidates": 513551,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 0,
+        "insertForward": 513551,
+        "insertReverse": 513551,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6",
+      "checkedAt": "2026-12-05T10:15:34.148Z",
+      "status": "applied",
+      "dryRun": false,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T10:29:12.403Z"
+    },
+    "work_04_12/reports/aut-eligible-dry-run.json": {
+      "id": "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+      "kind": "relations",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 513551,
+        "candidates": 513551,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 0,
+        "insertForward": 513551,
+        "insertReverse": 513551,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6",
+      "checkedAt": "2026-12-05T09:50:40.724Z",
+      "status": "dry-run",
+      "dryRun": true,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T10:04:21.171Z"
+    },
+    "work_04_12/reports/aut-eligible-verify.json": {
+      "id": "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+      "kind": "relations",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 513551,
+        "candidates": 513551,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 513551,
+        "existingReverse": 513551
+      },
+      "ready": true,
+      "approvalSha256": "d4550190ce7e942dad5566b3aa80c2c83d756f30bbecadfe7dc8cfc9acf83bb6",
+      "checkedAt": "2026-12-05T10:40:51.555Z",
+      "verified": true
+    },
+    "work_04_12/reports/aut-extract.json": {
+      "id": "0c9685fe-c911-4685-99e0-4098ed072c8d",
+      "kind": "relations",
+      "status": "prepared",
+      "ready": true,
+      "rows": 513684,
+      "manifest": {
+        "version": 1,
+        "kind": "import-bib-aut-relations",
+        "complete": true,
+        "limited": false,
+        "ready": true,
+        "source": "import_04_12.bib_records",
+        "sources": [
+          {
+            "library_code": "RSL01",
+            "source_sha256": "6808c861c63dc2aa2e821e3b8431522598528dc5389f54a94cd05439f649bb4f",
+            "path": "/source/rsl01_z00.dat",
+            "records": "15221239",
+            "completed_at": "2026-12-05T07:23:11.191984Z"
+          },
+          {
+            "library_code": "RSL03",
+            "source_sha256": "c03a03eb392af18d9fb98e35c0f8173b35cdc675a935dd3371fd0e0f6a79789e",
+            "path": "/source/rsl03_z00.dat",
+            "records": "1780888",
+            "completed_at": "2026-12-05T07:28:05.101284Z"
+          },
+          {
+            "library_code": "RSL06",
+            "source_sha256": "8937738cc5aa7609b37864abffb79a880d2b046d5adc49fad80252634f30a055",
+            "path": "/source/rsl06_z00.dat",
+            "records": "145710",
+            "completed_at": "2026-12-05T07:28:25.260478Z"
+          },
+          {
+            "library_code": "RSL07",
+            "source_sha256": "bc3dbe9229eaaf430ac9dcb37d438b97a094b2c7b15ab248c702a06f73858bd1",
+            "path": "/source/rsl07_z00.dat",
+            "records": "106525",
+            "completed_at": "2026-12-05T07:28:40.981981Z"
+          }
+        ],
+        "counts": {
+          "records": "17254362",
+          "references": "520520",
+          "pairs": "513684",
+          "duplicates": "2735",
+          "rejected": "4101"
+        },
+        "stageSha256": "c85567747ecc150f2da1a31e9c5116df6da7f6c08a638f17cfba44b09d3234fb"
+      }
+    },
+    "work_04_12/reports/aut-quarantine-missing.json": {
+      "id": "2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10",
+      "parentRunId": "0c9685fe-c911-4685-99e0-4098ed072c8d",
+      "kind": "relations",
+      "status": "prepared",
+      "ready": true,
+      "rows": 513551,
+      "counts": {
+        "sourceRows": 513684,
+        "accepted": 513551,
+        "excluded": 133,
+        "missingAuthorities": 34
+      },
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "manifest": {
+        "kind": "import-bib-aut-relations",
+        "ready": true,
+        "counts": {
+          "pairs": "513551",
+          "records": "17254362",
+          "rejected": "4101",
+          "duplicates": "2735",
+          "references": "520520"
+        },
+        "source": "import_04_12.bib_records",
+        "limited": false,
+        "sources": [
+          {
+            "path": "/source/rsl01_z00.dat",
+            "records": "15221239",
+            "completed_at": "2026-12-05T07:23:11.191984Z",
+            "library_code": "RSL01",
+            "source_sha256": "6808c861c63dc2aa2e821e3b8431522598528dc5389f54a94cd05439f649bb4f"
+          },
+          {
+            "path": "/source/rsl03_z00.dat",
+            "records": "1780888",
+            "completed_at": "2026-12-05T07:28:05.101284Z",
+            "library_code": "RSL03",
+            "source_sha256": "c03a03eb392af18d9fb98e35c0f8173b35cdc675a935dd3371fd0e0f6a79789e"
+          },
+          {
+            "path": "/source/rsl06_z00.dat",
+            "records": "145710",
+            "completed_at": "2026-12-05T07:28:25.260478Z",
+            "library_code": "RSL06",
+            "source_sha256": "8937738cc5aa7609b37864abffb79a880d2b046d5adc49fad80252634f30a055"
+          },
+          {
+            "path": "/source/rsl07_z00.dat",
+            "records": "106525",
+            "completed_at": "2026-12-05T07:28:40.981981Z",
+            "library_code": "RSL07",
+            "source_sha256": "bc3dbe9229eaaf430ac9dcb37d438b97a094b2c7b15ab248c702a06f73858bd1"
+          }
+        ],
+        "version": 1,
+        "complete": true,
+        "stageSha256": "cb9f499983ee2798653799459847a403326199d792ee521a0bcbdbe6264206cc",
+        "parentRunId": "0c9685fe-c911-4685-99e0-4098ed072c8d",
+        "filter": {
+          "policy": "missing_authority",
+          "sourceRows": 513684,
+          "accepted": 513551,
+          "excluded": 133,
+          "missingAuthorities": 34
+        }
+      },
+      "resumed": false
+    },
+    "work_04_12/reports/auth-rsl10-analyze.json": {
+      "id": "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 199191,
+        "candidates": 199191,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 199191,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9",
+      "checkedAt": "2026-12-05T08:10:03.334Z"
+    },
+    "work_04_12/reports/auth-rsl10-apply.json": {
+      "id": "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 199191,
+        "candidates": 199191,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 199191,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9",
+      "checkedAt": "2026-12-05T08:15:54.465Z",
+      "status": "applied",
+      "dryRun": false,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T08:18:34.913Z"
+    },
+    "work_04_12/reports/auth-rsl10-dry-run.json": {
+      "id": "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 199191,
+        "candidates": 199191,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 199191,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9",
+      "checkedAt": "2026-12-05T08:11:37.540Z",
+      "status": "dry-run",
+      "dryRun": true,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T08:14:21.426Z"
+    },
+    "work_04_12/reports/auth-rsl10-prepare.json": {
+      "version": 1,
+      "kind": "abis-authorities",
+      "complete": true,
+      "limited": false,
+      "library": "RSL10",
+      "identityPolicy": "numeric001",
+      "missingFormatPolicy": "reject",
+      "input": "/source/rsl10_z00.dat",
+      "inputSha256": "f00eadca52316f26af69144b4e1a76e1e61db301da40224f44e4da1affe24991",
+      "inputBytes": 177076516,
+      "counts": {
+        "processed": 277939,
+        "deleted": 78748,
+        "rejected": 0,
+        "exported": 199191,
+        "duplicates": 0,
+        "conflicts": 0,
+        "normalizedFormat": 0
+      },
+      "startedAt": "2026-12-05T05:33:59.990Z",
+      "file": "authorities.ndjson.gz",
+      "sha256": "b03886e9e613ae48e2a967a26be6ac4b800f4ec8c0678eb4aad99acf454877ac",
+      "ready": true,
+      "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "finishedAt": "2026-12-05T05:34:32.150Z"
+    },
+    "work_04_12/reports/auth-rsl10-stage.json": {
+      "id": "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+      "kind": "authorities",
+      "status": "prepared",
+      "rows": 199191,
+      "manifest": {
+        "version": 1,
+        "kind": "abis-authorities",
+        "complete": true,
+        "limited": false,
+        "library": "RSL10",
+        "identityPolicy": "numeric001",
+        "missingFormatPolicy": "reject",
+        "input": "/source/rsl10_z00.dat",
+        "inputSha256": "f00eadca52316f26af69144b4e1a76e1e61db301da40224f44e4da1affe24991",
+        "inputBytes": 177076516,
+        "counts": {
+          "processed": 277939,
+          "deleted": 78748,
+          "rejected": 0,
+          "exported": 199191,
+          "duplicates": 0,
+          "conflicts": 0,
+          "normalizedFormat": 0
+        },
+        "startedAt": "2026-12-05T05:33:59.990Z",
+        "file": "authorities.ndjson.gz",
+        "sha256": "b03886e9e613ae48e2a967a26be6ac4b800f4ec8c0678eb4aad99acf454877ac",
+        "ready": true,
+        "diagnosticsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "finishedAt": "2026-12-05T05:34:32.150Z",
+        "stageSha256": "9263c0415e30ac00e06f8c3401193c4577bd22b33e4dc0aa854216441df92216"
+      }
+    },
+    "work_04_12/reports/auth-rsl10-verify.json": {
+      "id": "1d2448ef-ff02-4104-bd0b-2e6fdc37d8a6",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 199191,
+        "candidates": 199191,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 199191,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "c5dc5ae84b2e0fedb9d6cd494bcce70a3dc5c0988443fe407d7fd397b3527bd9",
+      "checkedAt": "2026-12-05T08:20:27.462Z",
+      "verified": true
+    },
+    "work_04_12/reports/auth-rsl11-analyze.json": {
+      "id": "8eb2de96-ceab-466e-8388-0c208156c99c",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 343452,
+        "candidates": 343452,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 343452,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1",
+      "checkedAt": "2026-12-05T08:25:10.758Z"
+    },
+    "work_04_12/reports/auth-rsl11-apply.json": {
+      "id": "8eb2de96-ceab-466e-8388-0c208156c99c",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 343452,
+        "candidates": 343452,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 343452,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1",
+      "checkedAt": "2026-12-05T08:35:09.644Z",
+      "status": "applied",
+      "dryRun": false,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T08:39:50.861Z"
+    },
+    "work_04_12/reports/auth-rsl11-dry-run.json": {
+      "id": "8eb2de96-ceab-466e-8388-0c208156c99c",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 343452,
+        "candidates": 343452,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 343452,
+        "existingAuthorities": 0,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1",
+      "checkedAt": "2026-12-05T08:27:48.741Z",
+      "status": "dry-run",
+      "dryRun": true,
+      "verified": true,
+      "externalEffects": "not_requested",
+      "finishedAt": "2026-12-05T08:32:29.610Z"
+    },
+    "work_04_12/reports/auth-rsl11-prepare.json": {
+      "version": 1,
+      "kind": "abis-authorities",
+      "complete": true,
+      "limited": false,
+      "library": "RSL11",
+      "identityPolicy": "rsl11-nafpn",
+      "missingFormatPolicy": "reject",
+      "input": "/source/rsl11_z00.dat",
+      "inputSha256": "2916e68b98d9cb9796b8bb2a9dfed6f8e6c953026379074496fa9fdd6239aa8c",
+      "inputBytes": 341987131,
+      "counts": {
+        "processed": 347158,
+        "deleted": 3703,
+        "rejected": 3,
+        "exported": 343452,
+        "duplicates": 0,
+        "conflicts": 0,
+        "normalizedFormat": 0
+      },
+      "startedAt": "2026-12-05T05:34:33.392Z",
+      "file": "authorities.ndjson.gz",
+      "sha256": "8624ff2c8eebf6f334705b7013233ef9db586c3b44fdc10a2d52a15ab83a0612",
+      "ready": true,
+      "diagnosticsSha256": "b33d4888e5405b241d435232f00887306f59a34c207d2c92170c9015a7910da9",
+      "finishedAt": "2026-12-05T05:35:27.554Z"
+    },
+    "work_04_12/reports/auth-rsl11-stage.json": {
+      "id": "8eb2de96-ceab-466e-8388-0c208156c99c",
+      "kind": "authorities",
+      "status": "prepared",
+      "rows": 343452,
+      "manifest": {
+        "version": 1,
+        "kind": "abis-authorities",
+        "complete": true,
+        "limited": false,
+        "library": "RSL11",
+        "identityPolicy": "rsl11-nafpn",
+        "missingFormatPolicy": "reject",
+        "input": "/source/rsl11_z00.dat",
+        "inputSha256": "2916e68b98d9cb9796b8bb2a9dfed6f8e6c953026379074496fa9fdd6239aa8c",
+        "inputBytes": 341987131,
+        "counts": {
+          "processed": 347158,
+          "deleted": 3703,
+          "rejected": 3,
+          "exported": 343452,
+          "duplicates": 0,
+          "conflicts": 0,
+          "normalizedFormat": 0
+        },
+        "startedAt": "2026-12-05T05:34:33.392Z",
+        "file": "authorities.ndjson.gz",
+        "sha256": "8624ff2c8eebf6f334705b7013233ef9db586c3b44fdc10a2d52a15ab83a0612",
+        "ready": true,
+        "diagnosticsSha256": "b33d4888e5405b241d435232f00887306f59a34c207d2c92170c9015a7910da9",
+        "finishedAt": "2026-12-05T05:35:27.554Z",
+        "stageSha256": "e80ce58593628f91e270256721fd83fb4cdcd2f71b6ae7bfec93f558255a0f9d"
+      }
+    },
+    "work_04_12/reports/auth-rsl11-verify.json": {
+      "id": "8eb2de96-ceab-466e-8388-0c208156c99c",
+      "kind": "authorities",
+      "profile": {
+        "version": 1,
+        "authority": {
+          "RSL10": "public_04_12",
+          "RSL11": "public_04_12",
+          "TST11": "public_04_12"
+        },
+        "bibliographic": {
+          "RSL01": "public_04_12",
+          "RSL02": "public_04_12",
+          "RSL03": "public_04_12",
+          "RSL06": "public_04_12",
+          "RSL07": "public_04_12"
+        }
+      },
+      "counts": {
+        "rows": 343452,
+        "candidates": 343452,
+        "blocked": 0,
+        "missingBib": 0,
+        "missingAut": 0,
+        "ambiguousBib": 0,
+        "ambiguousAut": 0,
+        "conflicts": 0,
+        "descriptionErrors": 0,
+        "insertAuthorities": 0,
+        "existingAuthorities": 343452,
+        "insertForward": 0,
+        "insertReverse": 0,
+        "existingForward": 0,
+        "existingReverse": 0
+      },
+      "ready": true,
+      "approvalSha256": "dc501845667a0cc6784449123df3ce1553f4902806467721c699ac5f0680c1c1",
+      "checkedAt": "2026-12-05T08:43:03.760Z",
+      "verified": true
+    },
+    "work_04_12/reports/authority-sequence.json": {
+      "ready": true,
+      "target": "public_04_12",
+      "created": [],
+      "preservedTst11": 0,
+      "sequence": "public_04_12.authorities_system_number_seq"
+    },
+    "work_04_12/reports/authority-target.json": {
+      "ready": true,
+      "target": "public_04_12",
+      "created": [
+        "authorities",
+        "authority_relations"
+      ],
+      "preservedTst11": 223621,
+      "sequence": "public_04_12.authorities_system_number_seq"
+    },
+    "work_04_12/reports/bib-bib.json": {
+      "runId": "eb639131-eee2-44a0-a35e-15d796e4a280",
+      "status": "completed",
+      "ready": true,
+      "planHash": "4ff191e201903cbaf932eb6cdddf72da75c2bb6f6d174bb31f215c8d841c92b1",
+      "target": "public_04_12.document_relations",
+      "image": "sha256:8fadcdd9532e49d729fc424f93fd4077e77f782104bff51f6687eb3c5c4a1145",
+      "sourceRows": "12538566",
+      "variants": "12538323",
+      "exactDuplicates": "243",
+      "inserted": "12537774",
+      "identical": "0",
+      "verified": "12537774",
+      "targetMissingOpposite": "0",
+      "counts": [
+        {
+          "reason": "eligible",
+          "variants": "12537774",
+          "source_rows": "12538006",
+          "missing_opposite": "0"
+        },
+        {
+          "reason": "missing_from",
+          "variants": "164",
+          "source_rows": "164",
+          "missing_opposite": "1"
+        },
+        {
+          "reason": "missing_to",
+          "variants": "251",
+          "source_rows": "251",
+          "missing_opposite": "88"
+        },
+        {
+          "reason": "pair_conflict",
+          "variants": "100",
+          "source_rows": "100",
+          "missing_opposite": "0"
+        },
+        {
+          "reason": "unsupported_library",
+          "variants": "20",
+          "source_rows": "31",
+          "missing_opposite": "0"
+        },
+        {
+          "reason": "uuid_self_link",
+          "variants": "14",
+          "source_rows": "14",
+          "missing_opposite": "0"
+        }
+      ],
+      "elapsedMs": 3154092
+    },
+    "work_04_12/reports/final-transform.json": {
+      "status": "failed",
+      "rules": {
+        "BK": [
+          29,
+          30,
+          31,
+          33
+        ],
+        "CR": [
+          19,
+          29,
+          33,
+          34
+        ],
+        "MP": [
+          25,
+          31
+        ],
+        "MU": [
+          18,
+          19,
+          20
+        ],
+        "CF": [
+          26
+        ],
+        "VM": [
+          33,
+          34
+        ]
+      },
+      "schemas": [
+        {
+          "schema": "public_04_12",
+          "checked": 136022,
+          "changed": 103422,
+          "missing008": 8,
+          "cursor": "0204e223-df14-47e6-a296-0e09b3567303"
+        }
+      ],
+      "startedAt": "2026-12-06T10:20:47.528Z",
+      "error": "Short or invalid 008 requires review"
+    },
+    "work_04_12/reports/item-records-identities-2026-12-05T08-00-31.131Z.json": {
+      "operation": "item-records-identities-2026-12-05T08-00-31.131Z",
+      "status": "completed",
+      "startedAt": "2026-12-05T08:00:31.136Z",
+      "updated": "19381060",
+      "journal": "/work/reports/item-records-identities-2026-12-05T08-00-31.131Z.ndjson",
+      "event": "migration_completed",
+      "at": "2026-12-05T08:07:11.681Z",
+      "elapsedMs": 400550,
+      "stage": "verification",
+      "durationMs": 12249,
+      "run": "93585f66-a92c-43b5-9e68-c9dc1a4501d8",
+      "firstLine": "1",
+      "lastLine": "19381060",
+      "batchLines": "100000",
+      "plan": [
+        {
+          "Plan": {
+            "Node Type": "ModifyTable",
+            "Operation": "Update",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Relation Name": "item_records",
+            "Alias": "item_records",
+            "Startup Cost": 0.56,
+            "Total Cost": 156413.43,
+            "Plan Rows": 0,
+            "Plan Width": 0,
+            "Plans": [
+              {
+                "Node Type": "Index Scan",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Scan Direction": "Forward",
+                "Index Name": "item_records_pkey",
+                "Relation Name": "item_records",
+                "Alias": "item_records",
+                "Startup Cost": 0.56,
+                "Total Cost": 156413.43,
+                "Plan Rows": 91617,
+                "Plan Width": 22,
+                "Index Cond": "((run_id = '93585f66-a92c-43b5-9e68-c9dc1a4501d8'::uuid) AND (source_line >= '1'::bigint) AND (source_line < '100001'::bigint))",
+                "Filter": "(id IS NULL)"
+              }
+            ]
+          }
+        }
+      ],
+      "fromLine": "19300001",
+      "untilLine": "19400001",
+      "rows": 81060,
+      "finishedAt": "2026-12-05T08:07:11.680Z",
+      "verification": {
+        "total": "19381060",
+        "with_uuid": "19381060",
+        "missing_uuid": "0",
+        "accepted_final": "19380795",
+        "rejected": "265"
+      }
+    },
+    "work_04_12/reports/plan-load.json": {
+      "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+      "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+      "targetSchema": "public_04_12",
+      "status": "completed",
+      "committedParts": 10,
+      "totalParts": 10,
+      "counts": {
+        "items": "19380739",
+        "item_relations": "24621490",
+        "document_relations": "24621490"
+      },
+      "attemptElapsedMs": 3795759,
+      "parts": [
+        {
+          "part_no": 1,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2462863",
+          "expected_bib_to_item": "2462863",
+          "report": {
+            "part": 1,
+            "slot": 4,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2462863",
+              "document_relations": "2462863"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 63444,
+                "batches": 21,
+                "elapsedMs": 63450,
+                "durationMs": 63450
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 35967,
+                "batches": 21,
+                "elapsedMs": 35974,
+                "durationMs": 35974
+              },
+              "insert-item-relations": {
+                "rows": "2462863",
+                "batchMs": 99823,
+                "batches": 51,
+                "elapsedMs": 99833,
+                "durationMs": 99833
+              },
+              "verify-item-relations": {
+                "rows": "2462863",
+                "batchMs": 88466,
+                "batches": 51,
+                "elapsedMs": 88472,
+                "durationMs": 88472
+              },
+              "insert-document-relations": {
+                "rows": "2462863",
+                "batchMs": 115832,
+                "batches": 51,
+                "elapsedMs": 115837,
+                "durationMs": 115837
+              },
+              "verify-document-relations": {
+                "rows": "2462863",
+                "batchMs": 100849,
+                "batches": 51,
+                "elapsedMs": 100874,
+                "durationMs": 100874
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 504468,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2462863",
+              "verify-item-relations": "2462863",
+              "insert-document-relations": "2462863",
+              "verify-document-relations": "2462863"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:49:45.383Z",
+          "finished_at": "2026-12-06T08:58:09.865Z"
+        },
+        {
+          "part_no": 2,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2466339",
+          "expected_bib_to_item": "2466339",
+          "report": {
+            "part": 2,
+            "slot": 1,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2466339",
+              "document_relations": "2466339"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 68906,
+                "batches": 21,
+                "elapsedMs": 68909,
+                "durationMs": 68909
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 38311,
+                "batches": 21,
+                "elapsedMs": 38319,
+                "durationMs": 38319
+              },
+              "insert-item-relations": {
+                "rows": "2466339",
+                "batchMs": 94444,
+                "batches": 51,
+                "elapsedMs": 94452,
+                "durationMs": 94452
+              },
+              "verify-item-relations": {
+                "rows": "2466339",
+                "batchMs": 85749,
+                "batches": 51,
+                "elapsedMs": 85757,
+                "durationMs": 85757
+              },
+              "insert-document-relations": {
+                "rows": "2466339",
+                "batchMs": 116245,
+                "batches": 51,
+                "elapsedMs": 116247,
+                "durationMs": 116247
+              },
+              "verify-document-relations": {
+                "rows": "2466339",
+                "batchMs": 100755,
+                "batches": 51,
+                "elapsedMs": 100765,
+                "durationMs": 100765
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 504474,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2466339",
+              "verify-item-relations": "2466339",
+              "insert-document-relations": "2466339",
+              "verify-document-relations": "2466339"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:49:45.387Z",
+          "finished_at": "2026-12-06T08:58:09.866Z"
+        },
+        {
+          "part_no": 3,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2461076",
+          "expected_bib_to_item": "2461076",
+          "report": {
+            "part": 3,
+            "slot": 2,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2461076",
+              "document_relations": "2461076"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 64858,
+                "batches": 21,
+                "elapsedMs": 64861,
+                "durationMs": 64861
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 89389,
+                "batches": 21,
+                "elapsedMs": 89392,
+                "durationMs": 89393
+              },
+              "insert-item-relations": {
+                "rows": "2461076",
+                "batchMs": 98441,
+                "batches": 51,
+                "elapsedMs": 98445,
+                "durationMs": 98445
+              },
+              "verify-item-relations": {
+                "rows": "2461076",
+                "batchMs": 99669,
+                "batches": 51,
+                "elapsedMs": 99675,
+                "durationMs": 99675
+              },
+              "insert-document-relations": {
+                "rows": "2461076",
+                "batchMs": 115788,
+                "batches": 51,
+                "elapsedMs": 115795,
+                "durationMs": 115795
+              },
+              "verify-document-relations": {
+                "rows": "2461076",
+                "batchMs": 120934,
+                "batches": 51,
+                "elapsedMs": 120944,
+                "durationMs": 120944
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 589140,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2461076",
+              "verify-item-relations": "2461076",
+              "insert-document-relations": "2461076",
+              "verify-document-relations": "2461076"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:49:45.391Z",
+          "finished_at": "2026-12-06T08:59:34.535Z"
+        },
+        {
+          "part_no": 4,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2460978",
+          "expected_bib_to_item": "2460978",
+          "report": {
+            "part": 4,
+            "slot": 3,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2460978",
+              "document_relations": "2460978"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 118099,
+                "batches": 21,
+                "elapsedMs": 118104,
+                "durationMs": 118104
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 88897,
+                "batches": 21,
+                "elapsedMs": 88899,
+                "durationMs": 88899
+              },
+              "insert-item-relations": {
+                "rows": "2460978",
+                "batchMs": 115161,
+                "batches": 51,
+                "elapsedMs": 115171,
+                "durationMs": 115171
+              },
+              "verify-item-relations": {
+                "rows": "2460978",
+                "batchMs": 82487,
+                "batches": 51,
+                "elapsedMs": 82495,
+                "durationMs": 82495
+              },
+              "insert-document-relations": {
+                "rows": "2460978",
+                "batchMs": 145409,
+                "batches": 51,
+                "elapsedMs": 145418,
+                "durationMs": 145418
+              },
+              "verify-document-relations": {
+                "rows": "2460978",
+                "batchMs": 175752,
+                "batches": 51,
+                "elapsedMs": 175762,
+                "durationMs": 175762
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 725880,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2460978",
+              "verify-item-relations": "2460978",
+              "insert-document-relations": "2460978",
+              "verify-document-relations": "2460978"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:49:45.392Z",
+          "finished_at": "2026-12-06T09:01:51.280Z"
+        },
+        {
+          "part_no": 5,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2464464",
+          "expected_bib_to_item": "2464464",
+          "report": {
+            "part": 5,
+            "slot": 4,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2464464",
+              "document_relations": "2464464"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 179353,
+                "batches": 21,
+                "elapsedMs": 179358,
+                "durationMs": 179358
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 104265,
+                "batches": 21,
+                "elapsedMs": 104268,
+                "durationMs": 104268
+              },
+              "insert-item-relations": {
+                "rows": "2464464",
+                "batchMs": 96652,
+                "batches": 51,
+                "elapsedMs": 96659,
+                "durationMs": 96659
+              },
+              "verify-item-relations": {
+                "rows": "2464464",
+                "batchMs": 81773,
+                "batches": 51,
+                "elapsedMs": 81779,
+                "durationMs": 81779
+              },
+              "insert-document-relations": {
+                "rows": "2464464",
+                "batchMs": 161906,
+                "batches": 51,
+                "elapsedMs": 161919,
+                "durationMs": 161919
+              },
+              "verify-document-relations": {
+                "rows": "2464464",
+                "batchMs": 114020,
+                "batches": 51,
+                "elapsedMs": 114030,
+                "durationMs": 114030
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 738018,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2464464",
+              "verify-item-relations": "2464464",
+              "insert-document-relations": "2464464",
+              "verify-document-relations": "2464464"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:58:09.916Z",
+          "finished_at": "2026-12-06T09:10:27.949Z"
+        },
+        {
+          "part_no": 6,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2458858",
+          "expected_bib_to_item": "2458858",
+          "report": {
+            "part": 6,
+            "slot": 1,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2458858",
+              "document_relations": "2458858"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 172753,
+                "batches": 21,
+                "elapsedMs": 172758,
+                "durationMs": 172758
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 106064,
+                "batches": 21,
+                "elapsedMs": 106068,
+                "durationMs": 106068
+              },
+              "insert-item-relations": {
+                "rows": "2458858",
+                "batchMs": 103209,
+                "batches": 51,
+                "elapsedMs": 103218,
+                "durationMs": 103219
+              },
+              "verify-item-relations": {
+                "rows": "2458858",
+                "batchMs": 80010,
+                "batches": 51,
+                "elapsedMs": 80018,
+                "durationMs": 80018
+              },
+              "insert-document-relations": {
+                "rows": "2458858",
+                "batchMs": 161705,
+                "batches": 51,
+                "elapsedMs": 161716,
+                "durationMs": 161716
+              },
+              "verify-document-relations": {
+                "rows": "2458858",
+                "batchMs": 113686,
+                "batches": 51,
+                "elapsedMs": 113696,
+                "durationMs": 113696
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 737486,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2458858",
+              "verify-item-relations": "2458858",
+              "insert-document-relations": "2458858",
+              "verify-document-relations": "2458858"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:58:09.922Z",
+          "finished_at": "2026-12-06T09:10:27.419Z"
+        },
+        {
+          "part_no": 7,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2460420",
+          "expected_bib_to_item": "2460420",
+          "report": {
+            "part": 7,
+            "slot": 2,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2460420",
+              "document_relations": "2460420"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 151506,
+                "batches": 21,
+                "elapsedMs": 151509,
+                "durationMs": 151509
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 62770,
+                "batches": 21,
+                "elapsedMs": 62773,
+                "durationMs": 62773
+              },
+              "insert-item-relations": {
+                "rows": "2460420",
+                "batchMs": 114911,
+                "batches": 51,
+                "elapsedMs": 114923,
+                "durationMs": 114923
+              },
+              "verify-item-relations": {
+                "rows": "2460420",
+                "batchMs": 83020,
+                "batches": 51,
+                "elapsedMs": 83031,
+                "durationMs": 83031
+              },
+              "insert-document-relations": {
+                "rows": "2460420",
+                "batchMs": 190825,
+                "batches": 51,
+                "elapsedMs": 190844,
+                "durationMs": 190844
+              },
+              "verify-document-relations": {
+                "rows": "2460420",
+                "batchMs": 136117,
+                "batches": 51,
+                "elapsedMs": 136126,
+                "durationMs": 136126
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 739219,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2460420",
+              "verify-item-relations": "2460420",
+              "insert-document-relations": "2460420",
+              "verify-document-relations": "2460420"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T08:59:34.574Z",
+          "finished_at": "2026-12-06T09:11:53.804Z"
+        },
+        {
+          "part_no": 8,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2462814",
+          "expected_bib_to_item": "2462814",
+          "report": {
+            "part": 8,
+            "slot": 3,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2462814",
+              "document_relations": "2462814"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 382973,
+                "batches": 21,
+                "elapsedMs": 382974,
+                "durationMs": 382974
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 91834,
+                "batches": 21,
+                "elapsedMs": 91841,
+                "durationMs": 91841
+              },
+              "insert-item-relations": {
+                "rows": "2462814",
+                "batchMs": 83756,
+                "batches": 51,
+                "elapsedMs": 83760,
+                "durationMs": 83760
+              },
+              "verify-item-relations": {
+                "rows": "2462814",
+                "batchMs": 83854,
+                "batches": 51,
+                "elapsedMs": 83863,
+                "durationMs": 83863
+              },
+              "insert-document-relations": {
+                "rows": "2462814",
+                "batchMs": 137840,
+                "batches": 51,
+                "elapsedMs": 137848,
+                "durationMs": 137848
+              },
+              "verify-document-relations": {
+                "rows": "2462814",
+                "batchMs": 110461,
+                "batches": 51,
+                "elapsedMs": 110464,
+                "durationMs": 110464
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 890763,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2462814",
+              "verify-item-relations": "2462814",
+              "insert-document-relations": "2462814",
+              "verify-document-relations": "2462814"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T09:01:51.355Z",
+          "finished_at": "2026-12-06T09:16:42.137Z"
+        },
+        {
+          "part_no": 9,
+          "status": "verified",
+          "expected_items": "1938074",
+          "expected_item_to_bib": "2463859",
+          "expected_bib_to_item": "2463859",
+          "report": {
+            "part": 9,
+            "slot": 1,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938074",
+              "item_relations": "2463859",
+              "document_relations": "2463859"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938074",
+                "batchMs": 166534,
+                "batches": 21,
+                "elapsedMs": 166537,
+                "durationMs": 166537
+              },
+              "verify-items": {
+                "rows": "1938074",
+                "batchMs": 27398,
+                "batches": 21,
+                "elapsedMs": 27402,
+                "durationMs": 27402
+              },
+              "insert-item-relations": {
+                "rows": "2463859",
+                "batchMs": 87110,
+                "batches": 51,
+                "elapsedMs": 87120,
+                "durationMs": 87120
+              },
+              "verify-item-relations": {
+                "rows": "2463859",
+                "batchMs": 66442,
+                "batches": 51,
+                "elapsedMs": 66449,
+                "durationMs": 66449
+              },
+              "insert-document-relations": {
+                "rows": "2463859",
+                "batchMs": 123186,
+                "batches": 51,
+                "elapsedMs": 123194,
+                "durationMs": 123194
+              },
+              "verify-document-relations": {
+                "rows": "2463859",
+                "batchMs": 88586,
+                "batches": 51,
+                "elapsedMs": 88590,
+                "durationMs": 88590
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 559297,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938074",
+              "verify-items": "1938074",
+              "insert-item-relations": "2463859",
+              "verify-item-relations": "2463859",
+              "insert-document-relations": "2463859",
+              "verify-document-relations": "2463859"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T09:10:27.450Z",
+          "finished_at": "2026-12-06T09:19:46.765Z"
+        },
+        {
+          "part_no": 10,
+          "status": "verified",
+          "expected_items": "1938073",
+          "expected_item_to_bib": "2459819",
+          "expected_bib_to_item": "2459819",
+          "report": {
+            "part": 10,
+            "slot": 4,
+            "image": "sha256:ea3dfa863a3c7e5804c3fd467306b70513ca71dff3d933707aa0d4cb1af6244a",
+            "counts": {
+              "items": "1938073",
+              "item_relations": "2459819",
+              "document_relations": "2459819"
+            },
+            "phases": {
+              "insert-items": {
+                "rows": "1938073",
+                "batchMs": 165933,
+                "batches": 21,
+                "elapsedMs": 165938,
+                "durationMs": 165938
+              },
+              "verify-items": {
+                "rows": "1938073",
+                "batchMs": 27470,
+                "batches": 21,
+                "elapsedMs": 27473,
+                "durationMs": 27473
+              },
+              "insert-item-relations": {
+                "rows": "2459819",
+                "batchMs": 87173,
+                "batches": 51,
+                "elapsedMs": 87180,
+                "durationMs": 87180
+              },
+              "verify-item-relations": {
+                "rows": "2459819",
+                "batchMs": 66484,
+                "batches": 51,
+                "elapsedMs": 66487,
+                "durationMs": 66487
+              },
+              "insert-document-relations": {
+                "rows": "2459819",
+                "batchMs": 123145,
+                "batches": 51,
+                "elapsedMs": 123151,
+                "durationMs": 123151
+              },
+              "verify-document-relations": {
+                "rows": "2459819",
+                "batchMs": 88564,
+                "batches": 51,
+                "elapsedMs": 88572,
+                "durationMs": 88572
+              }
+            },
+            "status": "verified",
+            "attemptId": "e264633d-12fc-4701-94e5-a38d833c58a8",
+            "elapsedMs": 558809,
+            "sessionId": "5611081d-ed8a-409b-a35c-9f621bd72f8f",
+            "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+            "targetSchema": "public_04_12",
+            "verification": {
+              "invalid": "0",
+              "insert-items": "1938073",
+              "verify-items": "1938073",
+              "insert-item-relations": "2459819",
+              "verify-item-relations": "2459819",
+              "insert-document-relations": "2459819",
+              "verify-document-relations": "2459819"
+            }
+          },
+          "error": null,
+          "started_at": "2026-12-06T09:10:27.975Z",
+          "finished_at": "2026-12-06T09:19:46.789Z"
+        }
+      ]
+    },
+    "work_04_12/reports/public-final.json": {
+      "status": "completed",
+      "target": "public_04_12",
+      "counts": {
+        "documents": "17254362",
+        "authorities": "766264",
+        "items": "19380739",
+        "document_relations": "37672815",
+        "authority_relations": "513551",
+        "item_relations": "24621490"
+      },
+      "example": [
+        {
+          "id": "1f0a6cdb-5bb8-4319-b35a-b19a9873e2e0",
+          "barcode": "50-16144863",
+          "volume": "41",
+          "issue": "6",
+          "enumeration_a": "41",
+          "enumeration_b": "6"
+        }
+      ]
+    },
+    "work_04_12/reports/rel-lock-failure_04_12.json": {
+      "status": "failed",
+      "error": "Error: Another import pipeline operation is running"
+    },
+    "work_04_12/reports/rel-parallel_04_12.json": {
+      "id": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+      "candidateRun": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+      "status": "completed",
+      "workers": 4,
+      "elapsedMs": 27802037,
+      "coverage": {
+        "relations": "59090660",
+        "items": "19380795"
+      },
+      "relVerification": {
+        "total": "59025412",
+        "eligible": "58142080",
+        "invalid": "0"
+      },
+      "lnkVerification": {
+        "total": "15758875",
+        "invalid": "0",
+        "audit": {
+          "sources": "13466487",
+          "logical": "3361237991",
+          "eligible": "15758875",
+          "rejected": "3345479116"
+        }
+      }
+    },
+    "work_04_12/reports/rel.json": {
+      "status": "failed",
+      "error": "Error: EEXIST: file already exists, open '/work/reports/rel.json.ndjson'"
+    },
+    "work_04_12/reports/relation-plan.json": {
+      "candidate_run_id": "2a0a72eb-c272-40da-8b14-9ba3490a0f4c",
+      "algorithm": 1,
+      "image": "sha256:b427689dea9e902eb87077f2376bad5a0de081d842b13641bc9fe96f69d32d1f",
+      "batch_size": 100000,
+      "target_schema": "public_04_12",
+      "mapping": {
+        "boxes": {},
+        "texts": {},
+        "lending": [],
+        "version": 1,
+        "defaults": [],
+        "locations": []
+      },
+      "mapping_sha256": "2430f1a2ad2982d0067885488a4c89e21ad1d7c83b115ba8f1b20acc88dfaea8",
+      "conflict_policy": "approved-null-defer-v1",
+      "status": "completed",
+      "phase": "completed",
+      "cursor": {},
+      "batches": "81209",
+      "counters": {
+        "pairs": {
+          "seen": "74784287"
+        },
+        "parts": {
+          "seen": "19380739"
+        },
+        "attach": {
+          "seen": "49243800",
+          "eligible": "49242980"
+        },
+        "finalize": {
+          "seen": "49243800",
+          "blocked": "1324"
+        },
+        "decisions": {
+          "seen": "74784287",
+          "rejected": "883332",
+          "selected": "49243789",
+          "duplicates": "24657166"
+        },
+        "selection": {
+          "seen": "74784287",
+          "eligible": "73900955"
+        },
+        "plan-items": {
+          "seen": "19380795",
+          "eligible": "19380739"
+        },
+        "preservation": {
+          "seen": "59090660",
+          "preserved": "12538535"
+        },
+        "verify-items": {
+          "seen": "19380795",
+          "part_1": "1938074",
+          "part_2": "1938074",
+          "part_3": "1938074",
+          "part_4": "1938074",
+          "part_5": "1938074",
+          "part_6": "1938074",
+          "part_7": "1938074",
+          "part_8": "1938074",
+          "part_9": "1938074",
+          "invalid": "0",
+          "part_10": "1938073",
+          "deferred": "56",
+          "eligible": "19380739",
+          "with_warnings": "19380795"
+        },
+        "plan-symmetry": {
+          "seen": "49243800",
+          "blocked": "0"
+        },
+        "plan-relations": {
+          "seen": "49243800"
+        },
+        "verify-planned": {
+          "bi_1": "2462863",
+          "bi_2": "2466339",
+          "bi_3": "2461076",
+          "bi_4": "2460978",
+          "bi_5": "2464464",
+          "bi_6": "2458858",
+          "bi_7": "2460420",
+          "bi_8": "2462814",
+          "bi_9": "2463859",
+          "ib_1": "2462863",
+          "ib_2": "2466339",
+          "ib_3": "2461076",
+          "ib_4": "2460978",
+          "ib_5": "2464464",
+          "ib_6": "2458858",
+          "ib_7": "2460420",
+          "ib_8": "2462814",
+          "ib_9": "2463859",
+          "seen": "49243800",
+          "bi_10": "2459819",
+          "ib_10": "2459819",
+          "invalid": "0",
+          "deferred": "820",
+          "eligible": "49242980"
+        },
+        "verify-relations": {
+          "seen": "49243800",
+          "invalid": "0"
+        },
+        "verify-candidates": {
+          "seen": "74784287",
+          "invalid": "0",
+          "eligible": "73900955",
+          "rejected": "883332",
+          "selected": "49243789",
+          "duplicates": "24657166"
+        },
+        "verify-preservation": {
+          "seen": "5",
+          "invalid": "0"
+        }
+      },
+      "started_at": "2026-12-05T17:35:31.415Z",
+      "phase_started_at": "2026-12-06T00:52:16.284Z",
+      "updated_at": "2026-12-06T00:52:16.286Z",
+      "finished_at": "2026-12-06T00:52:16.286Z",
+      "verification": {
+        "items": "19380795",
+        "parts": "10",
+        "invalid": "0",
+        "rejected": "883332",
+        "selected": "49243789",
+        "relations": "49243800",
+        "candidates": "74784287",
+        "duplicates": "24657166",
+        "part_details": [
+          {
+            "items": "1938074",
+            "part_no": 1,
+            "bib_to_item": "2462863",
+            "item_to_bib": "2462863",
+            "last_item_id": "199018f7-ee8e-44d7-8b54-bc8a8eabcfaa",
+            "first_item_id": "00000043-1f9c-4557-98c6-32a34f8f2d20"
+          },
+          {
+            "items": "1938074",
+            "part_no": 2,
+            "bib_to_item": "2466339",
+            "item_to_bib": "2466339",
+            "last_item_id": "33256cb0-aebc-49bd-a99b-b13b9546bd99",
+            "first_item_id": "19901910-30d5-4771-a721-9b4c0fe39951"
+          },
+          {
+            "items": "1938074",
+            "part_no": 3,
+            "bib_to_item": "2461076",
+            "item_to_bib": "2461076",
+            "last_item_id": "4cc93f10-5d5d-4ed4-82fa-79727f847f85",
+            "first_item_id": "33256d84-c157-4891-9747-4600136f91a1"
+          },
+          {
+            "items": "1938074",
+            "part_no": 4,
+            "bib_to_item": "2460978",
+            "item_to_bib": "2460978",
+            "last_item_id": "6664eb1b-3d14-4bb4-ba61-ea67736e4d40",
+            "first_item_id": "4cc93f4e-c187-4173-8b11-99e815c0e617"
+          },
+          {
+            "items": "1938074",
+            "part_no": 5,
+            "bib_to_item": "2464464",
+            "item_to_bib": "2464464",
+            "last_item_id": "8004a511-2611-41fd-acf0-a9f6258adb39",
+            "first_item_id": "6664eb61-c96f-4161-906e-00e7ea8af552"
+          },
+          {
+            "items": "1938074",
+            "part_no": 6,
+            "bib_to_item": "2458858",
+            "item_to_bib": "2458858",
+            "last_item_id": "9998214a-522c-493f-b1b4-15c873533d68",
+            "first_item_id": "8004a651-71ba-4a7f-9df9-0160ebaf0ebd"
+          },
+          {
+            "items": "1938074",
+            "part_no": 7,
+            "bib_to_item": "2460420",
+            "item_to_bib": "2460420",
+            "last_item_id": "b33422b5-dfe9-410e-ba46-1bb09c689f68",
+            "first_item_id": "9998222c-7a01-4e9d-88d0-7734e2845bd7"
+          },
+          {
+            "items": "1938074",
+            "part_no": 8,
+            "bib_to_item": "2462814",
+            "item_to_bib": "2462814",
+            "last_item_id": "ccd32cf4-41c7-4794-9b50-86220d51ddf1",
+            "first_item_id": "b3342336-a7b5-41a2-a089-716c98990112"
+          },
+          {
+            "items": "1938074",
+            "part_no": 9,
+            "bib_to_item": "2463859",
+            "item_to_bib": "2463859",
+            "last_item_id": "e666b3c5-e992-4631-9ace-ac958a65c494",
+            "first_item_id": "ccd32e28-d3c7-4238-81e2-f659c451252c"
+          },
+          {
+            "items": "1938073",
+            "part_no": 10,
+            "bib_to_item": "2459819",
+            "item_to_bib": "2459819",
+            "last_item_id": "fffffee9-6127-4865-ba86-4283dde8bb04",
+            "first_item_id": "e666b47d-5c93-4c38-9cfa-45e8f79618c1"
+          }
+        ],
+        "deferred_items": "56",
+        "eligible_items": "19380739",
+        "planned_relations": "49243800",
+        "deferred_relations": "820",
+        "eligible_relations": "49242980",
+        "items_with_warnings": "19380795"
+      },
+      "error": null,
+      "parallel_workers": 4
+    },
+    "work_04_12/reports/tenant-copy.json": {
+      "status": "committed",
+      "mode": "apply",
+      "source": "public_04_12",
+      "suffix": "_04_12",
+      "startedAt": "2026-12-06T09:55:34.870Z",
+      "steps": [
+        {
+          "label": "lock_targets",
+          "startedAt": "2026-12-06T09:55:34.898Z",
+          "finishedAt": "2026-12-06T09:55:34.899Z",
+          "durationMs": 1,
+          "rowCount": null
+        },
+        {
+          "label": "lock_source_ddl",
+          "startedAt": "2026-12-06T09:55:34.899Z",
+          "finishedAt": "2026-12-06T09:55:34.900Z",
+          "durationMs": 1,
+          "rowCount": null
+        },
+        {
+          "label": "routing_public_04_12.authorities",
+          "startedAt": "2026-12-06T09:55:34.925Z",
+          "finishedAt": "2026-12-06T09:55:35.277Z",
+          "durationMs": 352,
+          "rowCount": 3
+        },
+        {
+          "label": "count_public_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:55:35.277Z",
+          "finishedAt": "2026-12-06T09:55:35.822Z",
+          "durationMs": 545,
+          "rowCount": 1
+        },
+        {
+          "label": "routing_public_04_12.documents",
+          "startedAt": "2026-12-06T09:55:35.822Z",
+          "finishedAt": "2026-12-06T09:56:31.324Z",
+          "durationMs": 55501,
+          "rowCount": 4
+        },
+        {
+          "label": "count_public_04_12.document_relations",
+          "startedAt": "2026-12-06T09:56:31.324Z",
+          "finishedAt": "2026-12-06T09:56:38.335Z",
+          "durationMs": 7010,
+          "rowCount": 1
+        },
+        {
+          "label": "routing_public_04_12.items",
+          "startedAt": "2026-12-06T09:56:38.335Z",
+          "finishedAt": "2026-12-06T09:56:53.185Z",
+          "durationMs": 14849,
+          "rowCount": 1
+        },
+        {
+          "label": "count_public_04_12.item_relations",
+          "startedAt": "2026-12-06T09:56:53.187Z",
+          "finishedAt": "2026-12-06T09:56:56.655Z",
+          "durationMs": 3468,
+          "rowCount": 1
+        },
+        {
+          "label": "orphan_check_public_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:56:56.657Z",
+          "finishedAt": "2026-12-06T09:56:57.953Z",
+          "durationMs": 1296,
+          "rowCount": 1
+        },
+        {
+          "label": "orphan_check_public_04_12.document_relations",
+          "startedAt": "2026-12-06T09:56:57.954Z",
+          "finishedAt": "2026-12-06T09:58:02.575Z",
+          "durationMs": 64621,
+          "rowCount": 1
+        },
+        {
+          "label": "orphan_check_public_04_12.item_relations",
+          "startedAt": "2026-12-06T09:58:02.576Z",
+          "finishedAt": "2026-12-06T09:58:24.625Z",
+          "durationMs": 22049,
+          "rowCount": 1
+        },
+        {
+          "label": "copy_rsl10_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:24.633Z",
+          "finishedAt": "2026-12-06T09:58:29.642Z",
+          "durationMs": 5009,
+          "rowCount": 199191
+        },
+        {
+          "label": "sequence_rsl10_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:29.647Z",
+          "finishedAt": "2026-12-06T09:58:29.650Z",
+          "durationMs": 3,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl10_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:29.650Z",
+          "finishedAt": "2026-12-06T09:58:31.542Z",
+          "durationMs": 1891,
+          "rowCount": 89349
+        },
+        {
+          "label": "copy_rsl11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:31.543Z",
+          "finishedAt": "2026-12-06T09:58:35.933Z",
+          "durationMs": 4389,
+          "rowCount": 343452
+        },
+        {
+          "label": "sequence_rsl11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:35.934Z",
+          "finishedAt": "2026-12-06T09:58:35.935Z",
+          "durationMs": 1,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl11_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:35.936Z",
+          "finishedAt": "2026-12-06T09:58:37.734Z",
+          "durationMs": 1798,
+          "rowCount": 424202
+        },
+        {
+          "label": "copy_tst11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:37.735Z",
+          "finishedAt": "2026-12-06T09:58:40.737Z",
+          "durationMs": 3002,
+          "rowCount": 223621
+        },
+        {
+          "label": "sequence_tst11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:40.738Z",
+          "finishedAt": "2026-12-06T09:58:40.739Z",
+          "durationMs": 0,
+          "rowCount": null
+        },
+        {
+          "label": "copy_tst11_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:40.740Z",
+          "finishedAt": "2026-12-06T09:58:40.981Z",
+          "durationMs": 241,
+          "rowCount": 0
+        },
+        {
+          "label": "verify_rsl10_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:40.982Z",
+          "finishedAt": "2026-12-06T09:58:41.023Z",
+          "durationMs": 40,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:41.023Z",
+          "finishedAt": "2026-12-06T09:58:41.090Z",
+          "durationMs": 67,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_tst11_04_12.authorities",
+          "startedAt": "2026-12-06T09:58:41.091Z",
+          "finishedAt": "2026-12-06T09:58:41.127Z",
+          "durationMs": 36,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl10_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:41.128Z",
+          "finishedAt": "2026-12-06T09:58:41.141Z",
+          "durationMs": 13,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl11_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:41.142Z",
+          "finishedAt": "2026-12-06T09:58:41.181Z",
+          "durationMs": 39,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_tst11_04_12.authority_relations",
+          "startedAt": "2026-12-06T09:58:41.182Z",
+          "finishedAt": "2026-12-06T09:58:41.183Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "copy_rsl01_04_12.documents",
+          "startedAt": "2026-12-06T09:58:41.183Z",
+          "finishedAt": "2026-12-06T10:01:03.683Z",
+          "durationMs": 142500,
+          "rowCount": 15221239
+        },
+        {
+          "label": "sequence_rsl01_04_12.documents",
+          "startedAt": "2026-12-06T10:01:03.687Z",
+          "finishedAt": "2026-12-06T10:01:03.690Z",
+          "durationMs": 2,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl01_04_12.document_relations",
+          "startedAt": "2026-12-06T10:01:03.691Z",
+          "finishedAt": "2026-12-06T10:05:43.831Z",
+          "durationMs": 280141,
+          "rowCount": 37672724
+        },
+        {
+          "label": "sequence_rsl02_04_12.documents",
+          "startedAt": "2026-12-06T10:05:43.854Z",
+          "finishedAt": "2026-12-06T10:05:43.859Z",
+          "durationMs": 4,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl03_04_12.documents",
+          "startedAt": "2026-12-06T10:05:43.861Z",
+          "finishedAt": "2026-12-06T10:06:47.362Z",
+          "durationMs": 63501,
+          "rowCount": 1780888
+        },
+        {
+          "label": "sequence_rsl03_04_12.documents",
+          "startedAt": "2026-12-06T10:06:47.371Z",
+          "finishedAt": "2026-12-06T10:06:47.374Z",
+          "durationMs": 3,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl03_04_12.document_relations",
+          "startedAt": "2026-12-06T10:06:47.374Z",
+          "finishedAt": "2026-12-06T10:07:44.441Z",
+          "durationMs": 57066,
+          "rowCount": 70
+        },
+        {
+          "label": "copy_rsl06_04_12.documents",
+          "startedAt": "2026-12-06T10:07:44.443Z",
+          "finishedAt": "2026-12-06T10:08:25.025Z",
+          "durationMs": 40581,
+          "rowCount": 145710
+        },
+        {
+          "label": "sequence_rsl06_04_12.documents",
+          "startedAt": "2026-12-06T10:08:25.030Z",
+          "finishedAt": "2026-12-06T10:08:25.031Z",
+          "durationMs": 1,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl06_04_12.document_relations",
+          "startedAt": "2026-12-06T10:08:25.032Z",
+          "finishedAt": "2026-12-06T10:09:11.047Z",
+          "durationMs": 46015,
+          "rowCount": 0
+        },
+        {
+          "label": "copy_rsl07_04_12.documents",
+          "startedAt": "2026-12-06T10:09:11.048Z",
+          "finishedAt": "2026-12-06T10:09:45.733Z",
+          "durationMs": 34684,
+          "rowCount": 106525
+        },
+        {
+          "label": "sequence_rsl07_04_12.documents",
+          "startedAt": "2026-12-06T10:09:45.737Z",
+          "finishedAt": "2026-12-06T10:09:45.738Z",
+          "durationMs": 1,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl07_04_12.document_relations",
+          "startedAt": "2026-12-06T10:09:45.739Z",
+          "finishedAt": "2026-12-06T10:10:27.323Z",
+          "durationMs": 41583,
+          "rowCount": 21
+        },
+        {
+          "label": "verify_rsl01_04_12.documents",
+          "startedAt": "2026-12-06T10:10:27.326Z",
+          "finishedAt": "2026-12-06T10:11:09.998Z",
+          "durationMs": 42671,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl02_04_12.documents",
+          "startedAt": "2026-12-06T10:11:09.998Z",
+          "finishedAt": "2026-12-06T10:11:09.999Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl03_04_12.documents",
+          "startedAt": "2026-12-06T10:11:10.000Z",
+          "finishedAt": "2026-12-06T10:11:12.101Z",
+          "durationMs": 2101,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl06_04_12.documents",
+          "startedAt": "2026-12-06T10:11:12.102Z",
+          "finishedAt": "2026-12-06T10:11:12.134Z",
+          "durationMs": 32,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl07_04_12.documents",
+          "startedAt": "2026-12-06T10:11:12.135Z",
+          "finishedAt": "2026-12-06T10:11:12.154Z",
+          "durationMs": 19,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl01_04_12.document_relations",
+          "startedAt": "2026-12-06T10:11:12.156Z",
+          "finishedAt": "2026-12-06T10:11:17.547Z",
+          "durationMs": 5389,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl02_04_12.document_relations",
+          "startedAt": "2026-12-06T10:11:17.547Z",
+          "finishedAt": "2026-12-06T10:11:17.548Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl03_04_12.document_relations",
+          "startedAt": "2026-12-06T10:11:17.549Z",
+          "finishedAt": "2026-12-06T10:11:17.550Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl06_04_12.document_relations",
+          "startedAt": "2026-12-06T10:11:17.550Z",
+          "finishedAt": "2026-12-06T10:11:17.552Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl07_04_12.document_relations",
+          "startedAt": "2026-12-06T10:11:17.552Z",
+          "finishedAt": "2026-12-06T10:11:17.553Z",
+          "durationMs": 1,
+          "rowCount": 1
+        },
+        {
+          "label": "copy_rsl50_04_12.items",
+          "startedAt": "2026-12-06T10:11:17.554Z",
+          "finishedAt": "2026-12-06T10:18:30.065Z",
+          "durationMs": 432511,
+          "rowCount": 19380739
+        },
+        {
+          "label": "sequence_rsl50_04_12.items",
+          "startedAt": "2026-12-06T10:18:30.075Z",
+          "finishedAt": "2026-12-06T10:18:30.079Z",
+          "durationMs": 4,
+          "rowCount": null
+        },
+        {
+          "label": "copy_rsl50_04_12.item_relations",
+          "startedAt": "2026-12-06T10:18:30.081Z",
+          "finishedAt": "2026-12-06T10:20:39.161Z",
+          "durationMs": 129080,
+          "rowCount": 24621490
+        },
+        {
+          "label": "verify_rsl50_04_12.items",
+          "startedAt": "2026-12-06T10:20:39.163Z",
+          "finishedAt": "2026-12-06T10:20:43.478Z",
+          "durationMs": 4315,
+          "rowCount": 1
+        },
+        {
+          "label": "verify_rsl50_04_12.item_relations",
+          "startedAt": "2026-12-06T10:20:43.479Z",
+          "finishedAt": "2026-12-06T10:20:46.565Z",
+          "durationMs": 3086,
+          "rowCount": 1
+        }
+      ],
+      "counts": {
+        "rsl10_04_12.authorities": 199191,
+        "rsl10_04_12.authority_relations": 89349,
+        "rsl11_04_12.authorities": 343452,
+        "rsl11_04_12.authority_relations": 424202,
+        "tst11_04_12.authorities": 223621,
+        "tst11_04_12.authority_relations": 0,
+        "rsl01_04_12.documents": 15221239,
+        "rsl01_04_12.document_relations": 37672724,
+        "rsl02_04_12.documents": 0,
+        "rsl02_04_12.document_relations": 0,
+        "rsl03_04_12.documents": 1780888,
+        "rsl03_04_12.document_relations": 70,
+        "rsl06_04_12.documents": 145710,
+        "rsl06_04_12.document_relations": 0,
+        "rsl07_04_12.documents": 106525,
+        "rsl07_04_12.document_relations": 21,
+        "rsl50_04_12.items": 19380739,
+        "rsl50_04_12.item_relations": 24621490
+      },
+      "sourceCounts": {
+        "authorities": 766264,
+        "authority_relations": 513551,
+        "documents": 17254362,
+        "document_relations": 37672815,
+        "items": 19380739,
+        "item_relations": 24621490
+      },
+      "verified": {
+        "authorities": {
+          "source": 766264,
+          "inserted": 766264,
+          "actual": 766264
+        },
+        "authority_relations": {
+          "source": 513551,
+          "inserted": 513551,
+          "actual": 513551
+        },
+        "documents": {
+          "source": 17254362,
+          "inserted": 17254362,
+          "actual": 17254362
+        },
+        "document_relations": {
+          "source": 37672815,
+          "inserted": 37672815,
+          "actual": 37672815
+        },
+        "items": {
+          "source": 19380739,
+          "inserted": 19380739,
+          "actual": 19380739
+        },
+        "item_relations": {
+          "source": 24621490,
+          "inserted": 24621490,
+          "actual": 24621490
+        }
+      },
+      "sequences": {
+        "rsl10_04_12.authorities_system_number_seq": 277940,
+        "rsl11_04_12.authorities_system_number_seq": 347171,
+        "tst11_04_12.authorities_system_number_seq": 224088,
+        "rsl01_04_12.documents_system_number_seq": 15884299,
+        "rsl02_04_12.documents_system_number_seq": 1,
+        "rsl03_04_12.documents_system_number_seq": 1793759,
+        "rsl06_04_12.documents_system_number_seq": 155251,
+        "rsl07_04_12.documents_system_number_seq": 525691,
+        "rsl50_04_12.items_system_number_seq": 19380740
+      },
+      "freeBytes": 540853559296,
+      "backendPid": 3829219,
+      "database": "abis-service-v3",
+      "username": "localuser",
+      "server": "10.251.232.53/32",
+      "updatedAt": "2026-12-06T10:20:46.581Z",
+      "current": null,
+      "columnMappings": {
+        "rsl10_04_12.authorities": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": []
+        },
+        "rsl10_04_12.authority_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl11_04_12.authorities": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": []
+        },
+        "rsl11_04_12.authority_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "tst11_04_12.authorities": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": []
+        },
+        "tst11_04_12.authority_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl01_04_12.documents": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": [
+            "library_code"
+          ]
+        },
+        "rsl01_04_12.document_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl02_04_12.documents": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": [
+            "library_code"
+          ]
+        },
+        "rsl02_04_12.document_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl03_04_12.documents": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": [
+            "library_code"
+          ]
+        },
+        "rsl03_04_12.document_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl06_04_12.documents": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": [
+            "library_code"
+          ]
+        },
+        "rsl06_04_12.document_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl07_04_12.documents": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"leader\", \"format\", \"fields\", \"hidden\", \"meta\", \"created_at\", \"updated_at\"",
+          "renamed": [],
+          "omitted": [],
+          "relaxedNullability": [
+            "library_code"
+          ]
+        },
+        "rsl07_04_12.document_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"page\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl50_04_12.items": {
+          "target": "\"id\", \"library_code\", \"system_number\", \"barcode\", \"previous_barcodes\", \"call_number\", \"accept_date\", \"inventory_number\", \"sub_library\", \"placement_date\", \"accession_date\", \"rfid\", \"price\", \"currency\", \"description\", \"additional_description\", \"format\", \"weight\", \"location\", \"current_location\", \"lending_status\", \"processing_status\", \"material_type\", \"comment_store\", \"comment_reader\", \"comment_loan\", \"processing_status_comment\", \"is_aged\", \"is_rare\", \"last_inventory_date\", \"inventory_number_created\", \"issue\", \"volume\", \"part\", \"year\", \"acquisition_id\", \"acquisition_sector\", \"inventory_type\", \"box_barcode\", \"created_at\", \"updated_at\", \"lending_group\"",
+          "source": "\"id\", \"library_code\", \"system_number\", \"barcode\", \"previous_barcodes\", \"call_number\", \"accept_date\", \"inventory_number\", \"sub_library\", \"placement_date\", \"accession_date\", \"rfid\", \"price\", \"currency\", \"description\", \"additional_description\", \"format\", \"weight\", \"location\", \"current_location\", \"lending_status\", \"processing_status\", \"material_type\", \"comment_store\", \"comment_reader\", \"comment_loan\", \"processing_status_comment\", \"is_aged\", \"is_rare\", \"last_inventory_date\", \"inventory_number_created\", \"issue\", \"volume\", \"part\", \"year\", \"acquisition_id\", \"acquisition_sector\", \"inventory_type\", \"box_barcode\", \"created_at\", \"updated_at\", \"lending_group\"",
+          "renamed": [],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        },
+        "rsl50_04_12.item_relations": {
+          "target": "\"rec_key_from\", \"rec_key_to\", \"lkr_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "source": "\"rec_key_from\", \"rec_key_to\", \"record_number\", \"lkr_type\", \"lkr_library\", \"lkr_text\", \"issue\", \"volume\", \"part\", \"year\", \"sort\", \"created_at\"",
+          "renamed": [
+            {
+              "from": "record_number",
+              "to": "lkr_number"
+            }
+          ],
+          "omitted": [
+            "quarter",
+            "month",
+            "day"
+          ],
+          "relaxedNullability": []
+        }
+      },
+      "routing": {
+        "authorities": [
+          {
+            "tenant": "rsl10",
+            "rows": "199191"
+          },
+          {
+            "tenant": "tst11",
+            "rows": "223621"
+          },
+          {
+            "tenant": "rsl11",
+            "rows": "343452"
+          }
+        ],
+        "documents": [
+          {
+            "tenant": "rsl06",
+            "rows": "145710"
+          },
+          {
+            "tenant": "rsl03",
+            "rows": "1780888"
+          },
+          {
+            "tenant": "rsl01",
+            "rows": "15221239"
+          },
+          {
+            "tenant": "rsl07",
+            "rows": "106525"
+          }
+        ],
+        "items": [
+          {
+            "tenant": "rsl50",
+            "rows": "19380739"
+          }
+        ]
+      },
+      "finishedAt": "2026-12-06T10:20:46.579Z",
+      "durationMs": 1511709
+    },
+    "work_04_12/reports/tenant-fast-apply_04_12.json": {
+      "status": "completed",
+      "workers": 4,
+      "batchSize": 5000,
+      "mode": "apply",
+      "rules": {
+        "BK": [
+          29,
+          30,
+          31,
+          33
+        ],
+        "CR": [
+          19,
+          29,
+          33,
+          34
+        ],
+        "MP": [
+          25,
+          31
+        ],
+        "MU": [
+          18,
+          19,
+          20
+        ],
+        "CF": [
+          26
+        ],
+        "VM": [
+          33,
+          34
+        ]
+      },
+      "startedAt": "2026-12-06T11:04:32.156Z",
+      "jobs": [
+        {
+          "schema": "rsl02_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 0,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 3,
+          "startedAt": "2026-12-06T11:04:32.179Z",
+          "finishedAt": "2026-12-06T11:04:32.183Z"
+        },
+        {
+          "schema": "rsl03_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 1780888,
+          "updated": 1721703,
+          "invalid": 0,
+          "worker": 1,
+          "startedAt": "2026-12-06T11:04:32.181Z",
+          "cursor": "fffffa11-3250-41f6-a11f-fed5d5deac61",
+          "updatedAt": "2026-12-06T11:10:09.271Z",
+          "finishedAt": "2026-12-06T11:10:09.272Z"
+        },
+        {
+          "schema": "rsl06_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 145710,
+          "updated": 145448,
+          "invalid": 0,
+          "worker": 2,
+          "startedAt": "2026-12-06T11:04:32.181Z",
+          "cursor": "fffdc037-3aad-449d-ac46-69618eaa857e",
+          "updatedAt": "2026-12-06T11:04:43.663Z",
+          "finishedAt": "2026-12-06T11:04:43.665Z"
+        },
+        {
+          "schema": "rsl07_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 106525,
+          "updated": 106414,
+          "invalid": 0,
+          "worker": 4,
+          "startedAt": "2026-12-06T11:04:32.181Z",
+          "cursor": "ffff4cc1-824b-43df-b5dd-3b335670bb17",
+          "updatedAt": "2026-12-06T11:04:43.097Z",
+          "finishedAt": "2026-12-06T11:04:43.098Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "3fffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3805153,
+          "updated": 2790900,
+          "invalid": 0,
+          "worker": 3,
+          "startedAt": "2026-12-06T11:04:32.183Z",
+          "cursor": "3fffff0a-9b2f-49ff-be21-0e1ef7bf70e7",
+          "updatedAt": "2026-12-06T11:17:35.431Z",
+          "finishedAt": "2026-12-06T11:17:35.431Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 1,
+          "lower": "40000000-0000-0000-0000-000000000000",
+          "upper": "7fffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3809369,
+          "updated": 2793389,
+          "invalid": 0,
+          "worker": 4,
+          "startedAt": "2026-12-06T11:04:43.099Z",
+          "cursor": "7fffff9d-a922-4fa5-9728-1e4d9af78df1",
+          "updatedAt": "2026-12-06T11:17:39.637Z",
+          "finishedAt": "2026-12-06T11:17:39.638Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 2,
+          "lower": "80000000-0000-0000-0000-000000000000",
+          "upper": "bfffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3802674,
+          "updated": 2789782,
+          "invalid": 0,
+          "worker": 2,
+          "startedAt": "2026-12-06T11:04:43.665Z",
+          "cursor": "bfffff14-f9e5-43e3-a095-7a1db4642bad",
+          "updatedAt": "2026-12-06T11:17:32.351Z",
+          "finishedAt": "2026-12-06T11:17:32.352Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 3,
+          "lower": "c0000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3804043,
+          "updated": 2789392,
+          "invalid": 0,
+          "worker": 1,
+          "startedAt": "2026-12-06T11:10:09.273Z",
+          "cursor": "ffffff72-7329-4ab1-bcfa-466fd4a107c5",
+          "updatedAt": "2026-12-06T11:22:05.544Z",
+          "finishedAt": "2026-12-06T11:22:05.546Z"
+        }
+      ],
+      "coverage": {
+        "rsl01_04_12": 15221239,
+        "rsl02_04_12": 0,
+        "rsl03_04_12": 1780888,
+        "rsl06_04_12": 145710,
+        "rsl07_04_12": 106525
+      },
+      "finishedAt": "2026-12-06T11:22:05.648Z"
+    },
+    "work_04_12/reports/tenant-fast-verify_04_12.json": {
+      "status": "completed",
+      "workers": 4,
+      "batchSize": 5000,
+      "mode": "verify",
+      "rules": {
+        "BK": [
+          29,
+          30,
+          31,
+          33
+        ],
+        "CR": [
+          19,
+          29,
+          33,
+          34
+        ],
+        "MP": [
+          25,
+          31
+        ],
+        "MU": [
+          18,
+          19,
+          20
+        ],
+        "CF": [
+          26
+        ],
+        "VM": [
+          33,
+          34
+        ]
+      },
+      "startedAt": "2026-12-06T13:48:16.219Z",
+      "jobs": [
+        {
+          "schema": "rsl02_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 0,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 1,
+          "startedAt": "2026-12-06T13:48:16.234Z",
+          "finishedAt": "2026-12-06T13:48:16.239Z"
+        },
+        {
+          "schema": "rsl03_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 1780888,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 4,
+          "startedAt": "2026-12-06T13:48:16.235Z",
+          "cursor": "fffffa11-3250-41f6-a11f-fed5d5deac61",
+          "updatedAt": "2026-12-06T13:50:39.499Z",
+          "finishedAt": "2026-12-06T13:50:39.500Z"
+        },
+        {
+          "schema": "rsl06_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 145710,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 2,
+          "startedAt": "2026-12-06T13:48:16.235Z",
+          "cursor": "fffdc037-3aad-449d-ac46-69618eaa857e",
+          "updatedAt": "2026-12-06T13:48:17.481Z",
+          "finishedAt": "2026-12-06T13:48:17.482Z"
+        },
+        {
+          "schema": "rsl07_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 106525,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 3,
+          "startedAt": "2026-12-06T13:48:16.236Z",
+          "cursor": "ffff4cc1-824b-43df-b5dd-3b335670bb17",
+          "updatedAt": "2026-12-06T13:48:17.284Z",
+          "finishedAt": "2026-12-06T13:48:17.285Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 0,
+          "lower": "00000000-0000-0000-0000-000000000000",
+          "upper": "3fffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3805153,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 1,
+          "startedAt": "2026-12-06T13:48:16.239Z",
+          "cursor": "3fffff0a-9b2f-49ff-be21-0e1ef7bf70e7",
+          "updatedAt": "2026-12-06T13:54:17.772Z",
+          "finishedAt": "2026-12-06T13:54:17.772Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 1,
+          "lower": "40000000-0000-0000-0000-000000000000",
+          "upper": "7fffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3809369,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 3,
+          "startedAt": "2026-12-06T13:48:17.286Z",
+          "cursor": "7fffff9d-a922-4fa5-9728-1e4d9af78df1",
+          "updatedAt": "2026-12-06T13:54:20.486Z",
+          "finishedAt": "2026-12-06T13:54:20.487Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 2,
+          "lower": "80000000-0000-0000-0000-000000000000",
+          "upper": "bfffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3802674,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 2,
+          "startedAt": "2026-12-06T13:48:17.483Z",
+          "cursor": "bfffff14-f9e5-43e3-a095-7a1db4642bad",
+          "updatedAt": "2026-12-06T13:54:15.817Z",
+          "finishedAt": "2026-12-06T13:54:15.818Z"
+        },
+        {
+          "schema": "rsl01_04_12",
+          "range": 3,
+          "lower": "c0000000-0000-0000-0000-000000000000",
+          "upper": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+          "status": "completed",
+          "checked": 3804043,
+          "updated": 0,
+          "invalid": 0,
+          "worker": 4,
+          "startedAt": "2026-12-06T13:50:39.500Z",
+          "cursor": "ffffff72-7329-4ab1-bcfa-466fd4a107c5",
+          "updatedAt": "2026-12-06T13:58:32.679Z",
+          "finishedAt": "2026-12-06T13:58:32.680Z"
+        }
+      ],
+      "coverage": {
+        "rsl01_04_12": 15221239,
+        "rsl02_04_12": 0,
+        "rsl03_04_12": 1780888,
+        "rsl06_04_12": 145710,
+        "rsl07_04_12": 106525
+      },
+      "finishedAt": "2026-12-06T13:58:32.765Z"
+    },
+    "work_04_12/reports/tenant-status-verify.json": {
+      "status": "completed",
+      "source": "public_04_12.items",
+      "target": "rsl50_04_12.items",
+      "checked": 19380739,
+      "updated": 0,
+      "startedAt": "2026-12-06T13:58:33.417Z",
+      "cursor": "fffffee9-6127-4865-ba86-4283dde8bb04",
+      "finishedAt": "2026-12-06T14:02:39.549Z"
+    },
+    "work_04_12/reports/z103-adm.json": {
+      "id": "33abed76-4cf5-452c-9b58-ee2f9e99125b",
+      "kind": "z103-11",
+      "input": "/source/rsl50_z103.dat",
+      "sha256": "5f28b7e57dccde147e4360e283033060f7c174976f56468f669af8a97ff392c1",
+      "status": "prepared",
+      "stats": {
+        "lines": 26560640,
+        "accepted": 26560592,
+        "rejected": 37,
+        "out_of_scope": 11,
+        "withWarnings": 1,
+        "bytes": 2415612372
+      }
+    },
+    "work_04_12/reports/z103-bib.json": {
+      "id": "ffa56504-47a9-40fc-8d94-afed5c7534ec",
+      "kind": "z103-11",
+      "input": "/source/rsl01_z103.dat",
+      "sha256": "579a3c4acf0780e1a628873b9011f0c40e535ca62f287bc5b316cdef0c4529c1",
+      "status": "prepared",
+      "stats": {
+        "lines": 32530020,
+        "accepted": 19989811,
+        "rejected": 1646,
+        "out_of_scope": 12538563,
+        "withWarnings": 149532,
+        "bytes": 4717743582
+      }
+    },
+    "work_04_12/reports/z30.json": {
+      "id": "93585f66-a92c-43b5-9e68-c9dc1a4501d8",
+      "kind": "z30",
+      "input": "/source/rsl50_z30_full.dat",
+      "sha256": "f4524df63febdd0a9cda8ce07b7fb74f4ceed1498dba6c62c6ade80cddbfb00e",
+      "status": "prepared",
+      "stats": {
+        "lines": 19381060,
+        "accepted": 19380795,
+        "rejected": 265,
+        "out_of_scope": 0,
+        "withWarnings": 12,
+        "bytes": 3585635972
+      }
+    },
+    "work_04_12/status/inputs_04_12.json": {
+      "source": "ЕХ_261204.xlsx",
+      "sourceSha256": "ba3c3ab58ff28ac57e56a42ef2e48c0cd2c93afedd3fcb09b6a89df7077925ce",
+      "counts": {
+        "ПП": 11444,
+        "ПО": 10841,
+        "ALEPH": 33027,
+        "Aleph-2": 477
+      },
+      "rows": 55789,
+      "conflictingDuplicates": 12,
+      "compatibleDuplicates": 0,
+      "locationsToReview": 5,
+      "conflicts": [
+        {
+          "step": 5,
+          "barcode": "1500024658",
+          "rows": [
+            {
+              "row_no": 2233,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 8017,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "1500026176",
+          "rows": [
+            {
+              "row_no": 1753,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 6107,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "1500031604",
+          "rows": [
+            {
+              "row_no": 1554,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 4711,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "1500191004",
+          "rows": [
+            {
+              "row_no": 1799,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 6609,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "1501007890",
+          "rows": [
+            {
+              "row_no": 9264,
+              "status": "40",
+              "location": "RO-H => OG"
+            },
+            {
+              "row_no": 10764,
+              "status": "30",
+              "location": "RO-H => OG"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2004126304",
+          "rows": [
+            {
+              "row_no": 1099,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 4835,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2010139760",
+          "rows": [
+            {
+              "row_no": 3066,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 6957,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2020131021",
+          "rows": [
+            {
+              "row_no": 3064,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 7077,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2020203731",
+          "rows": [
+            {
+              "row_no": 3703,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 7611,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2022058044",
+          "rows": [
+            {
+              "row_no": 638,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 8088,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2022189806",
+          "rows": [
+            {
+              "row_no": 822,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 8172,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "barcode": "2022605430",
+          "rows": [
+            {
+              "row_no": 3861,
+              "status": "30",
+              "location": "GTI"
+            },
+            {
+              "row_no": 5955,
+              "status": "40",
+              "location": "GTI"
+            }
+          ]
+        }
+      ],
+      "locations": [
+        {
+          "step": 5,
+          "row_no": 9674,
+          "barcode": "2020005854",
+          "location": "EX-L =>"
+        },
+        {
+          "step": 5,
+          "row_no": 10006,
+          "barcode": "1500192824",
+          "location": "EX-L =>"
+        },
+        {
+          "step": 5,
+          "row_no": 10038,
+          "barcode": "2020163124",
+          "location": "EX-R =>"
+        },
+        {
+          "step": 5,
+          "row_no": 10045,
+          "barcode": "2018470609",
+          "location": "EX-R =>"
+        },
+        {
+          "step": 5,
+          "row_no": 10069,
+          "barcode": "2018470619",
+          "location": "EX-R =>"
+        }
+      ],
+      "csvSha256": "0d87d37b441ccc3930bfee1df33065083005d935c4572384887a91f941dd1ae8"
+    },
+    "work_04_12/compute-small_04_12/completed_04_12.json": {
+      "status": "completed",
+      "libraries": [
+        "rsl03_04_12",
+        "rsl06_04_12",
+        "rsl07_04_12"
+      ],
+      "reusedRsl03Run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "finishedAt": "2026-12-06T13:48:15.566Z"
+    },
+    "start-receipt_04_12.json": {
+      "pid": 3435357,
+      "snapshot": "2026-12-04",
+      "target": "public_04_12",
+      "staging": "import_04_12",
+      "work": "/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12",
+      "source": "/mnt/rsl-catalog-data/RECORDS-AlephSeq/2026-12-04",
+      "images": {
+        "holdings": "sha256:063dc9b302de328115608f15e5dd93cb063a651b6091d15a9ece03e6affad340",
+        "documents": "sha256:5a7711180f8fba0ccb8bd17f1f4230aecdda5dd664919ed9aaa3f2e98d01fbc2",
+        "auth": "sha256:c2da8de6724c8fd00bcceaabebb2a0d4828f1678772229a02d24b47f8d954121",
+        "bib": "sha256:8fadcdd9532e49d729fc424f93fd4077e77f782104bff51f6687eb3c5c4a1145"
+      }
+    },
+    "fast-finals-receipt_04_12.json": {
+      "pid": 3846151,
+      "image": "sha256:9655c45c8ac710c1a8a4bfae7d5d0f1f3709c641f4f0d087f23c17dc7699f8fc",
+      "workers": 4,
+      "config": "/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12/fast-finals-config_04_12.json",
+      "mode": "tenant-only",
+      "short008": "pad-pipe-to-40-user-approved"
+    },
+    "small-compute-receipt_04_12.json": {
+      "pid": 3881546,
+      "image": "sha256:6e539a68d77f8b922e31ad5a39ed02ec042a5e48fd183205e0b4fec52598258b",
+      "reusedRsl03Run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "config": "/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12/small-compute-config_04_12.json"
+    },
+    "work_04_12/auth-rsl10/diagnostics.ndjson": {
+      "messages": []
+    },
+    "work_04_12/auth-rsl11/diagnostics.ndjson": {
+      "messages": [
+        {
+          "record": 77417,
+          "byteOffset": 62811497,
+          "code": "marc_validation",
+          "errors": [
+            {
+              "rule": "DR-E2",
+              "fieldIndex": 16,
+              "tag": "C0R",
+              "message": "Некорректный тег \"C0R\"."
+            }
+          ]
+        },
+        {
+          "record": 346715,
+          "byteOffset": 341384816,
+          "code": "marc_validation",
+          "errors": [
+            {
+              "rule": "DR-E2",
+              "fieldIndex": 9,
+              "tag": " 01",
+              "message": "Некорректный тег \" 01\"."
+            },
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 9,
+              "tag": " 01",
+              "message": "Поле  01 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "record": 346796,
+          "byteOffset": 341495079,
+          "code": "marc_validation",
+          "errors": [
+            {
+              "rule": "SF-G4",
+              "fieldIndex": 6,
+              "tag": "500",
+              "subfieldIndex": 0,
+              "message": "Подполе 1 поля 500 имеет недопустимый код \"K\"."
+            }
+          ]
+        }
+      ]
+    },
+    "work_04_12/bib-rsl01/diagnostics.ndjson": {
+      "messages": [
+        {
+          "recordIndex": 15440,
+          "byteOffset": 19084588,
+          "kind": "parse",
+          "message": "Error: Aleph-поле содержит неподдерживаемый маркер \"1\".",
+          "byteLength": 251
+        },
+        {
+          "recordIndex": 1303962,
+          "byteOffset": 1804102943,
+          "byteLength": 2218,
+          "recordId": "001335131",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 16,
+              "tag": "246",
+              "message": "Поле 246 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 1303962,
+          "byteOffset": 1804102943,
+          "byteLength": 2218,
+          "recordId": "001335131",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 4086532,
+          "byteOffset": 5738015606,
+          "byteLength": 1735,
+          "recordId": "004502851",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 13,
+              "tag": "500",
+              "message": "Поле 500 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 4086532,
+          "byteOffset": 5738015606,
+          "byteLength": 1735,
+          "recordId": "004502851",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 4108035,
+          "byteOffset": 5769812890,
+          "byteLength": 1255,
+          "recordId": "004526644",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 8,
+              "tag": "110",
+              "message": "Поле 110 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 4108035,
+          "byteOffset": 5769812890,
+          "byteLength": 1255,
+          "recordId": "004526644",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 15137464,
+          "byteOffset": 22284582952,
+          "byteLength": 3982,
+          "recordId": "015169536",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 17,
+              "tag": "246",
+              "message": "Поле 246 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 15137464,
+          "byteOffset": 22284582952,
+          "byteLength": 3982,
+          "recordId": "015169536",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 15789480,
+          "byteOffset": 23108848400,
+          "byteLength": 2755,
+          "recordId": "015735736",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 9,
+              "tag": "242",
+              "message": "Поле 242 не содержит кода подполя."
+            },
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 14,
+              "tag": "500",
+              "message": "Поле 500 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 15789480,
+          "byteOffset": 23108848400,
+          "byteLength": 2755,
+          "recordId": "015735736",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 15836280,
+          "byteOffset": 23178327449,
+          "byteLength": 282,
+          "recordId": "015872939",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "DF-G3",
+              "fieldIndex": 6,
+              "tag": "245",
+              "message": "Поле 245 не содержит кода подполя."
+            }
+          ]
+        },
+        {
+          "recordIndex": 15836280,
+          "byteOffset": 23178327449,
+          "byteLength": 282,
+          "recordId": "015872939",
+          "kind": "validation_rejected"
+        },
+        {
+          "recordIndex": 15839211,
+          "byteOffset": 23183375147,
+          "kind": "parse",
+          "message": "Error: Aleph-запись должна содержать ровно одно поле LDR; найдено 0.",
+          "byteLength": 77
+        }
+      ]
+    },
+    "work_04_12/bib-rsl02/diagnostics.ndjson": {
+      "messages": []
+    },
+    "work_04_12/bib-rsl03/diagnostics.ndjson": {
+      "messages": []
+    },
+    "work_04_12/bib-rsl06/diagnostics.ndjson": {
+      "messages": []
+    },
+    "work_04_12/bib-rsl07/diagnostics.ndjson": {
+      "messages": []
+    },
+    "work_04_12/bib-rsl60/diagnostics.ndjson": {
+      "messages": [
+        {
+          "recordIndex": 356983,
+          "byteOffset": 160711711,
+          "byteLength": 322,
+          "recordId": "000357009",
+          "kind": "validation",
+          "errors": [
+            {
+              "rule": "FMT",
+              "fieldIndex": 0,
+              "tag": "FMT",
+              "message": "Неизвестное значение FMT: \"HO\"."
+            }
+          ]
+        },
+        {
+          "recordIndex": 356983,
+          "byteOffset": 160711711,
+          "byteLength": 322,
+          "recordId": "000357009",
+          "kind": "validation_rejected"
+        }
+      ]
+    }
+  },
+  "computePhases": [
+    {
+      "at": "2026-12-06T11:28:37.022Z",
+      "event": "eight_phase_completed",
+      "bib": "rsl01_04_12",
+      "phase": "prepare",
+      "run": "10007434-716a-4b16-b7f2-31de81d08a49",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T12:18:03.493Z",
+      "event": "eight_phase_completed",
+      "bib": "rsl01_04_12",
+      "phase": "lkr",
+      "run": "10007434-716a-4b16-b7f2-31de81d08a49",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T12:25:52.099Z",
+      "event": "four_phase_completed",
+      "bib": "rsl01_04_12",
+      "phase": "sort",
+      "run": "10007434-716a-4b16-b7f2-31de81d08a49",
+      "workers": 4
+    },
+    {
+      "at": "2026-12-06T12:25:52.385Z",
+      "event": "eight_phase_completed",
+      "bib": "rsl02_04_12",
+      "phase": "prepare",
+      "run": "45918db6-4e72-4efb-8c2e-602f7beccb4c",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T12:25:52.578Z",
+      "event": "eight_phase_completed",
+      "bib": "rsl02_04_12",
+      "phase": "lkr",
+      "run": "45918db6-4e72-4efb-8c2e-602f7beccb4c",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T12:25:52.695Z",
+      "event": "four_phase_completed",
+      "bib": "rsl02_04_12",
+      "phase": "sort",
+      "run": "45918db6-4e72-4efb-8c2e-602f7beccb4c",
+      "workers": 4
+    },
+    {
+      "at": "2026-12-06T12:26:36.263Z",
+      "event": "eight_phase_completed",
+      "bib": "rsl03_04_12",
+      "phase": "prepare",
+      "run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:06.179Z",
+      "event": "small_phase_completed",
+      "bib": "rsl03_04_12",
+      "phase": "lkr",
+      "run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:06.292Z",
+      "event": "small_phase_completed",
+      "bib": "rsl03_04_12",
+      "phase": "sort",
+      "run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "workers": 4
+    },
+    {
+      "at": "2026-12-06T13:48:10.127Z",
+      "event": "small_phase_completed",
+      "bib": "rsl06_04_12",
+      "phase": "prepare",
+      "run": "0b238e2e-d437-46f9-a12d-d5f8ed33ed49",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:11.769Z",
+      "event": "small_phase_completed",
+      "bib": "rsl06_04_12",
+      "phase": "lkr",
+      "run": "0b238e2e-d437-46f9-a12d-d5f8ed33ed49",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:11.865Z",
+      "event": "small_phase_completed",
+      "bib": "rsl06_04_12",
+      "phase": "sort",
+      "run": "0b238e2e-d437-46f9-a12d-d5f8ed33ed49",
+      "workers": 4
+    },
+    {
+      "at": "2026-12-06T13:48:14.093Z",
+      "event": "small_phase_completed",
+      "bib": "rsl07_04_12",
+      "phase": "prepare",
+      "run": "bdf36c04-c91e-4f20-a557-93a84f9bc7ca",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:15.460Z",
+      "event": "small_phase_completed",
+      "bib": "rsl07_04_12",
+      "phase": "lkr",
+      "run": "bdf36c04-c91e-4f20-a557-93a84f9bc7ca",
+      "workers": 8
+    },
+    {
+      "at": "2026-12-06T13:48:15.565Z",
+      "event": "small_phase_completed",
+      "bib": "rsl07_04_12",
+      "phase": "sort",
+      "run": "bdf36c04-c91e-4f20-a557-93a84f9bc7ca",
+      "workers": 4
+    },
+    {
+      "at": "2026-12-06T13:48:15.566Z",
+      "event": "small_libraries_completed",
+      "status": "completed",
+      "libraries": [
+        "rsl03_04_12",
+        "rsl06_04_12",
+        "rsl07_04_12"
+      ],
+      "reusedRsl03Run": "b7b02579-828d-4155-8c9d-441322ffbbb5",
+      "finishedAt": "2026-12-06T13:48:15.566Z"
+    }
+  ]
+}

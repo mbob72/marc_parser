@@ -1,0 +1,595 @@
+{
+  "snapshot": "2026-12-04",
+  "collection": {
+    "snapshot": "2026-12-04",
+    "startedAt": "2026-12-07T07:28:26.302151+00:00",
+    "finishedAt": "2026-12-07T07:34:03.402002+00:00",
+    "workers": 4,
+    "readOnly": true,
+    "exports": [
+      {
+        "name": "item-own-rules",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "185c8813442e2d2420d86a232890e2b948bdba7429e1c8f652eb690e1395979e",
+        "elapsedSeconds": 7.678,
+        "count": 1
+      },
+      {
+        "name": "itm-incomplete",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "a8fe7c2f92df06bc027b87eb51f910b64f0cb5e48476bade50f18bc092afdbfb",
+        "elapsedSeconds": 96.304,
+        "count": 0
+      },
+      {
+        "name": "z103-rejected",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "706bd57bedb77686199f160e281126893f1abfdcecc77a02418477ddc3cf1990",
+        "elapsedSeconds": 49.469,
+        "count": 1683
+      },
+      {
+        "name": "aut-missing",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "26febc95c42967926f29cd0b89baa0abfdc100170388dca2abdb5bb4b3e3bfee",
+        "elapsedSeconds": 5.699,
+        "count": 133
+      },
+      {
+        "name": "bib-bib-pair_conflict",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "562a882a6c21eb7cfbc2fcd26ff6fe2f658c0304951581cd7e79c3b8953e248c",
+        "elapsedSeconds": 18.101,
+        "count": 100
+      },
+      {
+        "name": "bib-empty",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "f1a004b95c7d66be2fb26688f5bee05e7169b01ffd2742ab5327e707adf53452",
+        "elapsedSeconds": 61.542,
+        "count": 313
+      },
+      {
+        "name": "items-primary",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "0058f3476dfa1503d99fd6130e12e50a37a99d9ff874580ee57f14a705548d0c",
+        "elapsedSeconds": 26.989,
+        "count": 56
+      },
+      {
+        "name": "bib-bib-unsupported_library",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "bec2aadf3ce08f9c9352bfefc5a5fec184ce0761e4b0bd512c1341e4e3023717",
+        "elapsedSeconds": 14.826,
+        "count": 20
+      },
+      {
+        "name": "z30-rejected",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "626c3d599196356e1835aeb960ddcef76a835b13693671fc540ea7eda480225e",
+        "elapsedSeconds": 28.04,
+        "count": 265
+      },
+      {
+        "name": "status-gaps",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "3270918683f053822581b5e964fc3867f37eced284c8404e8ac50c45e1df9ff5",
+        "elapsedSeconds": 18.089,
+        "count": 543819
+      },
+      {
+        "name": "aut-format",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "02b97e73f41ad032703fbde3f3f8e5ee399e745e0fa9696388e624eab6b939e3",
+        "elapsedSeconds": 1.724,
+        "count": 4101
+      },
+      {
+        "name": "bib-bib-uuid_self_link",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "31fb953efcf94cb3a96b1a7ee50556291520ca314dc20d71aa6ec1f8989a87a5",
+        "elapsedSeconds": 12.533,
+        "count": 14
+      },
+      {
+        "name": "rel-endpoints",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "744083974f8c361ede65427ad662999b681ce8522591ab22c1791d30c00072cc",
+        "elapsedSeconds": 129.984,
+        "count": 568
+      },
+      {
+        "name": "bib-bib-missing_to",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "2a1766d10705ff19145d85e6f9c4e0d0d893afd109a14e90b8b0772ba805fee2",
+        "elapsedSeconds": 11.008,
+        "count": 251
+      },
+      {
+        "name": "links-quarantine",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "2c432102836a8efa0935cd82ce9d317905f0e88564325cdbbf11d423670d303e",
+        "elapsedSeconds": 250.938,
+        "count": 820
+      },
+      {
+        "name": "bib-parse",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "f3c5fb0818aacad87052a1a3509f81ce507078b2f6dabf0b8bf09070795eabeb",
+        "elapsedSeconds": 54.427,
+        "count": 2
+      },
+      {
+        "name": "bib-bib-missing_from",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "ad99349932bf576044147305815c2f6968afc870f5e94795af7f8a6286ad0c9d",
+        "elapsedSeconds": 10.295,
+        "count": 164
+      },
+      {
+        "name": "bib-format-ho",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "6b25d37b3af062f91024f4011588130fa39fef4bd92986092ffe1511760e11b9",
+        "elapsedSeconds": 56.943,
+        "count": 1
+      },
+      {
+        "name": "bib-subfield",
+        "exit": 0,
+        "error": "",
+        "sqlSha256": "0eadb6fee2820a94f6805884e926142f16451f1cdbee26ae5efc43308b1f4ebf",
+        "elapsedSeconds": 60.464,
+        "count": 6
+      },
+      {
+        "name": "auth-rejected",
+        "exit": 0,
+        "error": "",
+        "count": 3,
+        "source": "/home/bobryshevmy/ex-parser/full-snapshot_04_12/work_04_12/auth-rsl11/diagnostics.ndjson"
+      }
+    ]
+  },
+  "archives": [
+    {
+      "name": "status-gaps",
+      "title": "ЕХ: пропуски мэппинга статусов и хранения",
+      "expected": 543819,
+      "unit": "уникальные ЕХ",
+      "note": "543797 нет только хранения; 21 нет только статуса; 1 нет обоих. Это пропуски справочников, не расхождение скопированных статусов.",
+      "count": 543819,
+      "addressableRows": 543819,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl50_z30_full.dat": 543819
+      },
+      "reasons": {
+        "missing_status": 21,
+        "missing_store": 543797,
+        "missing_store + missing_status": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/status-gaps.zip",
+      "bytes": 4032657,
+      "sha256": "98637e4d05b38cc8a8ad5910fab8da70fab694aad4ab13a57702dcde3cdb2d4d"
+    },
+    {
+      "name": "aut-format",
+      "title": "БЗ–НЗ: некорректный формат ссылки",
+      "expected": 4101,
+      "unit": "отклонённые подполя $0",
+      "note": "Затронуто 3666 разных БЗ; сами БЗ не отклонены. Повторяющиеся номера в выгрузке сохраняют 4101 вхождение.",
+      "count": 4101,
+      "addressableRows": 4101,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z00.dat": 4076,
+        "rsl06_z00.dat": 25
+      },
+      "reasons": {
+        "authority_reference_format": 4101
+      },
+      "archive": "artifacts/parsing-2026-12-04/aut-format.zip",
+      "bytes": 50307,
+      "sha256": "4ab33e8d307d86689a6b809c91b474ae22fe699c894aa103ba1faaa88a209ce8",
+      "uniqueBibliographicRecords": 3666
+    },
+    {
+      "name": "z103-rejected",
+      "title": "Связи: первичные отказы Z103",
+      "expected": 1683,
+      "unit": "физические строки Z103",
+      "note": "1682 invalid_utf8 и 1 source_address. Буквальный Z103_REC_KEY не заменяется адресом Z103_REC_KEY_1.",
+      "count": 1683,
+      "addressableRows": 1683,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 1646,
+        "rsl50_z103.dat": 37
+      },
+      "reasons": {
+        "invalid_utf8": 1682,
+        "source_address": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/z103-rejected.zip",
+      "bytes": 32515,
+      "sha256": "28e82dd146a3b2d560e80254c36879c71bf9c18173cc83178d3046623a0e2e24"
+    },
+    {
+      "name": "links-quarantine",
+      "title": "REL/LNK: окончательный карантин",
+      "expected": 820,
+      "unit": "направленные связи",
+      "note": "808 attribute_conflict; 4 item_deferred; 8 pair_type_conflict+item_deferred. Два направления одной пары сохраняются; всего 410 пар.",
+      "count": 820,
+      "addressableRows": 820,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 408,
+        "rsl50_z103.dat": 412
+      },
+      "reasons": {
+        "attribute_conflict": 808,
+        "item_deferred": 4,
+        "pair_type_conflict + item_deferred": 8
+      },
+      "archive": "artifacts/parsing-2026-12-04/links-quarantine.zip",
+      "bytes": 18147,
+      "sha256": "22a6435665c85f0e86b147c94e4f301057bffaacbc2f0588c6a8a8928e2a5b05"
+    },
+    {
+      "name": "rel-endpoints",
+      "title": "REL: БЗ и основная связь ADM",
+      "expected": 568,
+      "unit": "кандидаты REL",
+      "note": "Точные комбинации причин: 2 bib_not_found; 419 bib_not_found+item_not_found+missing_primary_relation; 144 bib_not_found+missing_primary_relation; 3 multiple_primary_relations. Обычный item_not_found исключён.",
+      "count": 568,
+      "addressableRows": 568,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 93,
+        "rsl50_z103.dat": 475
+      },
+      "reasons": {
+        "bib_not_found": 2,
+        "bib_not_found + item_not_found + missing_primary_relation": 419,
+        "bib_not_found + missing_primary_relation": 144,
+        "multiple_primary_relations": 3
+      },
+      "archive": "artifacts/parsing-2026-12-04/rel-endpoints.zip",
+      "bytes": 11429,
+      "sha256": "aecefc0e84d4e4ec904fd1c5c726c760690404be57f16db3f17f2687fb109dea"
+    },
+    {
+      "name": "bib-empty",
+      "title": "БЗ: пустые поля после фильтрации",
+      "expected": 313,
+      "unit": "БЗ",
+      "note": "Технические записи; не являются ошибкой каталога.",
+      "count": 313,
+      "addressableRows": 313,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z00.dat": 313
+      },
+      "reasons": {
+        "После исключения служебных полей массив MARC fields пуст": 313
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-empty.zip",
+      "bytes": 5408,
+      "sha256": "7c78b99193b3a3f8babd30771b596d233e8e6c11f2e85dc1eaf6564a2ea984ba"
+    },
+    {
+      "name": "z30-rejected",
+      "title": "ЕХ: первичные отказы Z30",
+      "expected": 265,
+      "unit": "физические строки Z30",
+      "note": "144 invalid_utf8; 120 строк с 25 колонками и 1 с 26 вместо 24. Ключ читается из первой TAB-колонки адресованной исходной строки.",
+      "count": 265,
+      "addressableRows": 265,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl50_z30_full.dat": 265
+      },
+      "reasons": {
+        "invalid_utf8": 144,
+        "invalid_z30": 121
+      },
+      "archive": "artifacts/parsing-2026-12-04/z30-rejected.zip",
+      "bytes": 7983,
+      "sha256": "f468d10483744957f854e3d66af6d09ab1f530ecf762b259cae10506497ab79a"
+    },
+    {
+      "name": "bib-bib-missing_to",
+      "title": "БЗ–БЗ: Цель не найдена",
+      "expected": 251,
+      "unit": "направленные варианты",
+      "note": "Один вариант может иметь несколько исходных вхождений; source_count не суммируется с количеством вариантов.",
+      "count": 251,
+      "addressableRows": 251,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 251
+      },
+      "reasons": {
+        "missing_to": 251
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-bib-missing_to.zip",
+      "bytes": 7855,
+      "sha256": "9c7741629e06bc8b279267793945ed155276b26ab8af9424dbaaf7b4da90d3ef"
+    },
+    {
+      "name": "bib-bib-missing_from",
+      "title": "БЗ–БЗ: Источник не найден",
+      "expected": 164,
+      "unit": "направленные варианты",
+      "note": "Один вариант может иметь несколько исходных вхождений; source_count не суммируется с количеством вариантов.",
+      "count": 164,
+      "addressableRows": 164,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 164
+      },
+      "reasons": {
+        "missing_from": 164
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-bib-missing_from.zip",
+      "bytes": 4587,
+      "sha256": "c8ba0ecb85f601dbaffb95247d672d719f33bb1aac25b3c29cb5c43e6a2f1e7e"
+    },
+    {
+      "name": "aut-missing",
+      "title": "БЗ–НЗ: нормативная запись не найдена",
+      "expected": 133,
+      "unit": "уникальные пары БЗ–НЗ",
+      "note": "133 пары к 34 отсутствующим НЗ; обе стороны пары сохранены.",
+      "count": 133,
+      "addressableRows": 133,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z00.dat": 132,
+        "rsl03_z00.dat": 1
+      },
+      "reasons": {
+        "missing_authority": 133
+      },
+      "archive": "artifacts/parsing-2026-12-04/aut-missing.zip",
+      "bytes": 3456,
+      "sha256": "d57b535c9b4c9b28aa42da1afa79b787704873ecd693c80c9845c4a66de5565b",
+      "uniqueMissingAuthorities": 34
+    },
+    {
+      "name": "bib-bib-pair_conflict",
+      "title": "БЗ–БЗ: Конфликт вариантов пары",
+      "expected": 100,
+      "unit": "направленные варианты",
+      "note": "Один вариант может иметь несколько исходных вхождений; source_count не суммируется с количеством вариантов.",
+      "count": 100,
+      "addressableRows": 100,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 100
+      },
+      "reasons": {
+        "pair_conflict": 100
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-bib-pair_conflict.zip",
+      "bytes": 4268,
+      "sha256": "b94fff31ee68571b174b02b376d9dd5fba769f8abe12d8dcc446e149c6adcbdd"
+    },
+    {
+      "name": "items-primary",
+      "title": "ЕХ: отсутствует пригодная основная REL",
+      "expected": 56,
+      "unit": "уникальные ЕХ",
+      "note": "missing_usable_primary_relation; ЕХ отложены и не загружены.",
+      "count": 56,
+      "addressableRows": 56,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl50_z30_full.dat": 56
+      },
+      "reasons": {
+        "missing_usable_primary_relation": 56
+      },
+      "archive": "artifacts/parsing-2026-12-04/items-primary.zip",
+      "bytes": 1952,
+      "sha256": "c5903bca1a8fb6c715e15b82195e162db237f875ad2e0b8f9941f5e069f8cfc6"
+    },
+    {
+      "name": "bib-bib-unsupported_library",
+      "title": "БЗ–БЗ: Неподдерживаемая библиотека",
+      "expected": 20,
+      "unit": "направленные варианты",
+      "note": "Один вариант может иметь несколько исходных вхождений; source_count не суммируется с количеством вариантов.",
+      "count": 20,
+      "addressableRows": 20,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 9,
+        "rsl50_z103.dat": 11
+      },
+      "reasons": {
+        "unsupported_library": 20
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-bib-unsupported_library.zip",
+      "bytes": 2445,
+      "sha256": "b9eacb2eeeb4eab4c61ed5b836d03336f2f97c0e376254ade8f100a6a43ebde7"
+    },
+    {
+      "name": "bib-bib-uuid_self_link",
+      "title": "БЗ–БЗ: UUID-ссылка на себя",
+      "expected": 14,
+      "unit": "направленные варианты",
+      "note": "Один вариант может иметь несколько исходных вхождений; source_count не суммируется с количеством вариантов.",
+      "count": 14,
+      "addressableRows": 14,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z103.dat": 14
+      },
+      "reasons": {
+        "uuid_self_link": 14
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-bib-uuid_self_link.zip",
+      "bytes": 1750,
+      "sha256": "90c3ee3290d0aab81c0fcb22c8a593790f042ad88cd8fc92e7a4db752918b9f0"
+    },
+    {
+      "name": "excel-conflicts",
+      "title": "Excel статусов: конфликтующие повторы",
+      "expected": 12,
+      "unit": "баркоды",
+      "note": "На листе ПО действовало правило последней корректной строки по каждому полю; различающиеся исходные строки сохранены.",
+      "count": 12,
+      "addressableRows": 12,
+      "unaddressableRows": 0,
+      "files": {
+        "ЕХ_261204.xlsx": 12
+      },
+      "reasons": {},
+      "archive": "artifacts/parsing-2026-12-04/excel-conflicts.zip",
+      "bytes": 1569,
+      "sha256": "6f7edb5cfd60b896b116d14e3b260c54205267b46187aa8dc6286cef9eb71a5c"
+    },
+    {
+      "name": "bib-subfield",
+      "title": "БЗ: поле без кода подполя",
+      "expected": 6,
+      "unit": "БЗ",
+      "note": "DF-G3: шесть записей, в одной два дефектных поля; запись не удваивается.",
+      "count": 6,
+      "addressableRows": 6,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z00.dat": 6
+      },
+      "reasons": {
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":13,\"tag\":\"500\",\"message\":\"Поле 500 не содержит кода подполя.\"}": 1,
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":16,\"tag\":\"246\",\"message\":\"Поле 246 не содержит кода подполя.\"}": 1,
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":17,\"tag\":\"246\",\"message\":\"Поле 246 не содержит кода подполя.\"}": 1,
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":6,\"tag\":\"245\",\"message\":\"Поле 245 не содержит кода подполя.\"}": 1,
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":8,\"tag\":\"110\",\"message\":\"Поле 110 не содержит кода подполя.\"}": 1,
+        "{\"rule\":\"DF-G3\",\"fieldIndex\":9,\"tag\":\"242\",\"message\":\"Поле 242 не содержит кода подполя.\"} + {\"rule\":\"DF-G3\",\"fieldIndex\":14,\"tag\":\"500\",\"message\":\"Поле 500 не содержит кода подполя.\"}": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-subfield.zip",
+      "bytes": 1608,
+      "sha256": "25541750c39a80e2c417e8e288090e454786b4722032f898f4f0af451dd679bb"
+    },
+    {
+      "name": "excel-locations",
+      "title": "Excel статусов: неполный ТМП",
+      "expected": 5,
+      "unit": "строки Excel",
+      "note": "Неверный ТМП не заменял рассчитанное местоположение. Баркод — ключ поиска ЕХ, не Z30_REC_KEY.",
+      "count": 5,
+      "addressableRows": 5,
+      "unaddressableRows": 0,
+      "files": {
+        "ЕХ_261204.xlsx": 5
+      },
+      "reasons": {},
+      "archive": "artifacts/parsing-2026-12-04/excel-locations.zip",
+      "bytes": 1342,
+      "sha256": "10ab458887c92fd3ef2e998efb1d8a1f52a555e6f60978e8cc36c76b920c089b"
+    },
+    {
+      "name": "auth-rejected",
+      "title": "НЗ: ошибки MARC",
+      "expected": 3,
+      "unit": "физические НЗ",
+      "note": "RSL11: 1 DR-E2; 1 DR-E2+DF-G3; 1 SF-G4. Три разные записи, не четыре отдельных отказа.",
+      "count": 3,
+      "addressableRows": 3,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl11_z00.dat": 3
+      },
+      "reasons": {
+        "DF-G3 + DR-E2": 1,
+        "DR-E2": 1,
+        "SF-G4": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/auth-rejected.zip",
+      "bytes": 1570,
+      "sha256": "0ee9c0f0002277e7b3d7442898485c9171a65537bd69e6d5fba55164ab0a1180"
+    },
+    {
+      "name": "bib-parse",
+      "title": "БЗ: синтаксический разбор",
+      "expected": 2,
+      "unit": "физические БЗ",
+      "note": "Одна запись без LDR; одна с неподдерживаемым маркером 1. Это не прежняя категория «два LDR».",
+      "count": 2,
+      "addressableRows": 2,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl01_z00.dat": 2
+      },
+      "reasons": {
+        "Error: Aleph-запись должна содержать ровно одно поле LDR; найдено 0.": 1,
+        "Error: Aleph-поле содержит неподдерживаемый маркер \"1\".": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-parse.zip",
+      "bytes": 1522,
+      "sha256": "9111431604aba4ceca3bf10cdac26bf0a3b0d58e4a0bbf1f6c25e226e6dadb69"
+    },
+    {
+      "name": "bib-format-ho",
+      "title": "БЗ RSL60: формат HO",
+      "expected": 1,
+      "unit": "БЗ",
+      "note": "Формат HO не поддержан текущим маршрутом.",
+      "count": 1,
+      "addressableRows": 1,
+      "unaddressableRows": 0,
+      "files": {
+        "rsl60_z00.dat": 1
+      },
+      "reasons": {
+        "{\"rule\":\"FMT\",\"fieldIndex\":0,\"tag\":\"FMT\",\"message\":\"Неизвестное значение FMT: \\\"HO\\\".\"}": 1
+      },
+      "archive": "artifacts/parsing-2026-12-04/bib-format-ho.zip",
+      "bytes": 1341,
+      "sha256": "0be1f9713b46c97970d63a7691d55bd8c1e38d7d34d05e38fbade1cc3fcc0596"
+    },
+    {
+      "name": "itm-incomplete",
+      "title": "LNK: неполные исходные ITM",
+      "expected": null,
+      "unit": "исходные ITM",
+      "note": "Ошибки самого ITM; несовпадения перебора ITM × ЕХ в реестр не включаются.",
+      "count": 0,
+      "addressableRows": 0,
+      "unaddressableRows": 0,
+      "files": {},
+      "reasons": {},
+      "archive": "artifacts/parsing-2026-12-04/itm-incomplete.zip",
+      "bytes": 982,
+      "sha256": "a8b95d4df537f7efbddab7b470839b133f03662160432f0d930a1abb75903665"
+    }
+  ],
+  "ownRuleChecks": [
+    {
+      "reasons": [],
+      "rows": "19380795"
+    }
+  ]
+}

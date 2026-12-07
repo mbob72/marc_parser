@@ -1,0 +1,2 @@
+-- Только чтение. Единица: уникальные пары БЗ–НЗ
+WITH missing AS (SELECT payload FROM import_04_12.auth_source_rows WHERE run_id='0c9685fe-c911-4685-99e0-4098ed072c8d' EXCEPT SELECT payload FROM import_04_12.auth_source_rows WHERE run_id='2ce8dba7-b96e-4e61-9d0f-8ee16bfcae10') SELECT lower(payload->>'bib_library')||'_z00.dat' file,lpad(payload->>'bib_number',9,'0') key,'Z00_DOC_NUMBER' key_name,payload->>'aut_library' authority_library,lpad(payload->>'aut_number',9,'0') authority_number,'missing_authority' reason FROM missing;

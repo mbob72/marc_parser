@@ -1,0 +1,2 @@
+-- Только чтение. Единица: отклонённые подполя $0
+SELECT lower(b.library_code)||'_z00.dat' file,lpad(b.system_number::text,9,'0') key,'Z00_DOC_NUMBER' key_name,d.reason,d.field_position,d.subfield_position,d.value FROM import_04_12.bib_auth_diagnostics d JOIN import_04_12.bib_records b ON b.id=d.bib_id WHERE d.run_id='0c9685fe-c911-4685-99e0-4098ed072c8d' AND d.reason='authority_reference_format';

@@ -1,0 +1,15 @@
+{
+  "snapshot": "2026-11-24",
+  "sourceRepository": "rsl-abis-service-v2",
+  "sourcePath": "docs/parsing-2026-11-24/parsing-summary.md",
+  "sourceSha256": "ec372943e977b28b86cc06e3f34f7ef63d00be4e721d2f9b03ed0c578f50750b",
+  "reportedPublicCounts": {
+    "documents": 17219958,
+    "authorities": 765579,
+    "items": 19354388,
+    "document_relations": 37512423,
+    "authority_relations": 503474,
+    "item_relations": 24520531
+  },
+  "kind": "historical_report_not_requeried"
+}

@@ -1,0 +1,5912 @@
+{
+  "startedAt": "2026-12-07T06:57:03.540818+00:00",
+  "finishedAt": "2026-12-07T07:03:25.377981+00:00",
+  "affectedRecords": 9791910,
+  "overwrittenCharacters": 27062124,
+  "sourceMeaningfulCharacters": 27062124,
+  "byLibrary": {
+    "rsl01": 7819081,
+    "rsl02": 0,
+    "rsl03": 1721012,
+    "rsl06": 145433,
+    "rsl07": 106384
+  },
+  "byFormat": {
+    "BK": 8615219,
+    "CF": 22221,
+    "CR": 706773,
+    "MP": 84615,
+    "MU": 114845,
+    "VM": 248237
+  },
+  "byCharacter": {
+    "#": 22,
+    "-": 840,
+    "0": 20934766,
+    "1": 620382,
+    "a": 75921,
+    "b": 1497,
+    "c": 685526,
+    "d": 9380,
+    "e": 36696,
+    "f": 16472,
+    "g": 19642,
+    "h": 9350,
+    "i": 15244,
+    "j": 546,
+    "k": 157449,
+    "l": 305,
+    "m": 13020,
+    "n": 320295,
+    "o": 9319,
+    "p": 17510,
+    "q": 88,
+    "r": 532337,
+    "s": 27240,
+    "t": 4282,
+    "u": 3509422,
+    "v": 1764,
+    "w": 758,
+    "x": 4858,
+    "y": 1852,
+    "z": 35341
+  },
+  "byPosition": [
+    {
+      "format": "BK",
+      "position": 29,
+      "character": "#",
+      "count": 6
+    },
+    {
+      "format": "BK",
+      "position": 29,
+      "character": "-",
+      "count": 282
+    },
+    {
+      "format": "BK",
+      "position": 29,
+      "character": "0",
+      "count": 5804637
+    },
+    {
+      "format": "BK",
+      "position": 29,
+      "character": "1",
+      "count": 188066
+    },
+    {
+      "format": "BK",
+      "position": 29,
+      "character": "u",
+      "count": 1
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "#",
+      "count": 8
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "-",
+      "count": 281
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "0",
+      "count": 6954081
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "1",
+      "count": 4312
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "a",
+      "count": 1
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "c",
+      "count": 1
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "n",
+      "count": 5235
+    },
+    {
+      "format": "BK",
+      "position": 30,
+      "character": "u",
+      "count": 125
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "#",
+      "count": 8
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "-",
+      "count": 277
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "0",
+      "count": 6847794
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "1",
+      "count": 116795
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "c",
+      "count": 1
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "n",
+      "count": 369
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "r",
+      "count": 1
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "u",
+      "count": 7
+    },
+    {
+      "format": "BK",
+      "position": 31,
+      "character": "y",
+      "count": 3
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "0",
+      "count": 785444
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "1",
+      "count": 74713
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "c",
+      "count": 24394
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "d",
+      "count": 1593
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "e",
+      "count": 14823
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "f",
+      "count": 14249
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "h",
+      "count": 270
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "i",
+      "count": 2922
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "j",
+      "count": 206
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "k",
+      "count": 5
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "m",
+      "count": 2528
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "p",
+      "count": 7712
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "s",
+      "count": 4207
+    },
+    {
+      "format": "BK",
+      "position": 33,
+      "character": "u",
+      "count": 3396252
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "a",
+      "count": 141
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "b",
+      "count": 120
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "c",
+      "count": 24
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "d",
+      "count": 342
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "e",
+      "count": 1
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "f",
+      "count": 55
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "g",
+      "count": 7
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "h",
+      "count": 8979
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "i",
+      "count": 10525
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "j",
+      "count": 1
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "m",
+      "count": 1107
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "u",
+      "count": 4
+    },
+    {
+      "format": "CF",
+      "position": 26,
+      "character": "z",
+      "count": 915
+    },
+    {
+      "format": "CR",
+      "position": 19,
+      "character": "n",
+      "count": 11007
+    },
+    {
+      "format": "CR",
+      "position": 19,
+      "character": "p",
+      "count": 5
+    },
+    {
+      "format": "CR",
+      "position": 19,
+      "character": "r",
+      "count": 530426
+    },
+    {
+      "format": "CR",
+      "position": 19,
+      "character": "u",
+      "count": 101965
+    },
+    {
+      "format": "CR",
+      "position": 19,
+      "character": "x",
+      "count": 4858
+    },
+    {
+      "format": "CR",
+      "position": 29,
+      "character": "0",
+      "count": 322512
+    },
+    {
+      "format": "CR",
+      "position": 29,
+      "character": "1",
+      "count": 124
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "0",
+      "count": 5
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "a",
+      "count": 369
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "b",
+      "count": 390
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "c",
+      "count": 602388
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "d",
+      "count": 5742
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "e",
+      "count": 6756
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "f",
+      "count": 341
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "h",
+      "count": 15
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "k",
+      "count": 2630
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "r",
+      "count": 1
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "u",
+      "count": 1092
+    },
+    {
+      "format": "CR",
+      "position": 33,
+      "character": "z",
+      "count": 362
+    },
+    {
+      "format": "CR",
+      "position": 34,
+      "character": "0",
+      "count": 148018
+    },
+    {
+      "format": "CR",
+      "position": 34,
+      "character": "1",
+      "count": 224652
+    },
+    {
+      "format": "CR",
+      "position": 34,
+      "character": "u",
+      "count": 2
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "a",
+      "count": 68618
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "b",
+      "count": 402
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "c",
+      "count": 61
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "d",
+      "count": 27
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "e",
+      "count": 14878
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "f",
+      "count": 17
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "g",
+      "count": 18
+    },
+    {
+      "format": "MP",
+      "position": 25,
+      "character": "z",
+      "count": 567
+    },
+    {
+      "format": "MP",
+      "position": 31,
+      "character": "0",
+      "count": 72273
+    },
+    {
+      "format": "MP",
+      "position": 31,
+      "character": "1",
+      "count": 11720
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "a",
+      "count": 195
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "b",
+      "count": 498
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "c",
+      "count": 4931
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "d",
+      "count": 1264
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "f",
+      "count": 731
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "g",
+      "count": 3
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "h",
+      "count": 19
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "j",
+      "count": 339
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "m",
+      "count": 9076
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "n",
+      "count": 492
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "o",
+      "count": 7164
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "p",
+      "count": 2876
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "r",
+      "count": 332
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "s",
+      "count": 22482
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "t",
+      "count": 61
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "u",
+      "count": 46
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "v",
+      "count": 328
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "w",
+      "count": 758
+    },
+    {
+      "format": "MU",
+      "position": 18,
+      "character": "z",
+      "count": 5077
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "a",
+      "count": 2
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "b",
+      "count": 65
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "c",
+      "count": 1530
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "d",
+      "count": 271
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "f",
+      "count": 1075
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "g",
+      "count": 17224
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "h",
+      "count": 67
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "i",
+      "count": 44
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "l",
+      "count": 36
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "m",
+      "count": 306
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "n",
+      "count": 2959
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "o",
+      "count": 2155
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "p",
+      "count": 6917
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "q",
+      "count": 88
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "r",
+      "count": 1575
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "s",
+      "count": 550
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "t",
+      "count": 4221
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "u",
+      "count": 8778
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "v",
+      "count": 587
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "y",
+      "count": 1849
+    },
+    {
+      "format": "MU",
+      "position": 19,
+      "character": "z",
+      "count": 6372
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "a",
+      "count": 6581
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "b",
+      "count": 18
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "c",
+      "count": 3143
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "d",
+      "count": 140
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "e",
+      "count": 238
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "g",
+      "count": 1118
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "m",
+      "count": 3
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "n",
+      "count": 67942
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "u",
+      "count": 275
+    },
+    {
+      "format": "MU",
+      "position": 20,
+      "character": "z",
+      "count": 21903
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "0",
+      "count": 2
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "a",
+      "count": 12
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "b",
+      "count": 4
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "c",
+      "count": 48905
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "d",
+      "count": 1
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "f",
+      "count": 4
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "g",
+      "count": 1272
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "i",
+      "count": 1753
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "k",
+      "count": 154814
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "l",
+      "count": 25
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "n",
+      "count": 232
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "r",
+      "count": 2
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "s",
+      "count": 1
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "u",
+      "count": 848
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "v",
+      "count": 849
+    },
+    {
+      "format": "VM",
+      "position": 33,
+      "character": "z",
+      "count": 119
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "a",
+      "count": 2
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "c",
+      "count": 148
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "l",
+      "count": 244
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "n",
+      "count": 232059
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "u",
+      "count": 27
+    },
+    {
+      "format": "VM",
+      "position": 34,
+      "character": "z",
+      "count": 26
+    }
+  ],
+  "examples": [
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000008245"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000348211"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000002"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000562560"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368772"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000002"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000347831"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368772"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000040526"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350001"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "002103698"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "002374068"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001605100"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000349989"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "003337936"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "001843687"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "004832185"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "005483552"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001054997"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000351236"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000353051"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000002"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004961106"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003131605"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003131443"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003131126"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "003135549"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "004963322"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "003131804"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002694272"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "000898901"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "003130868"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "003398788"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002146694"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "003091623"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "014051360"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000841072"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000840833"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "x",
+      "actual": "|",
+      "aleph_id": "002375933"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000842452"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "004504904"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "014688532"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004350355"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002797194"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000855735"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003091623"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "003527668"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "009861481"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "009904764"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "008799976"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "002954835"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000842885"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "001236283"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841072"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000843098"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002954835"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "001855453"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002895638"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003144806"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003502348"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000880503"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "008082311"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "002970585"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "003005341"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000880504"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000880503"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "003122530"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001986599"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000985600"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "001883653"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000704677"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002497557"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "004264977"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000984166"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000986408"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000984194"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "001874980"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000986384"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000893404"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "001836697"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "009903125"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "001898824"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "w",
+      "actual": "|",
+      "aleph_id": "001878730"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000949853"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001880866"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000986408"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000986384"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "001883653"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000893404"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "001975700"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "002067234"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "004885518"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000704677"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000949855"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000985600"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "001903271"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "q",
+      "actual": "|",
+      "aleph_id": "002040069"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "001889440"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000984166"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "000985916"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "001864142"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000984194"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "y",
+      "actual": "|",
+      "aleph_id": "001976504"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000949853"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000984166"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002075401"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000984194"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "001978217"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001926980"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "001877830"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "002067305"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000985603"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002506868"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000893404"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "008643039"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "013910268"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000867949"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "008511560"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "006599313"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "000903465"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "000852374"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "008159955"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000904750"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "015777453"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000841199"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "003135311"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002993580"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003135311"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "003136287"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000852374"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000902636"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000867949"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000020"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000349736"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000005"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000451118"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368375"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000005"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000347819"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368375"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000294936"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000349655"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "002103703"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000886900"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "002373671"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000351098"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000354720"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "001844855"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "002126911"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001238043"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000351242"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000451118"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000005"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004961092"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003131509"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003130865"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003130854"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "004324332"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "003133066"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002694277"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "003130659"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001849688"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "004317211"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "003130878"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000865077"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000841109"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000380543"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "x",
+      "actual": "|",
+      "aleph_id": "000975539"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841790"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "004082067"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "015671772"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000854359"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "010142160"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000847278"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "005401176"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "005451042"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "009861322"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "013662715"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "006516915"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000845000"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "010118909"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841790"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000843852"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000888796"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002583681"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003146813"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003816653"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000621842"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "002957711"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "002957992"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002955798"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "001856640"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000621842"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "001886828"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001986600"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000984074"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985717"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000985674"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002004457"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "003379747"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001836290"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "001949101"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "001836922"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000985558"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000985598"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000984097"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "002032198"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "009860045"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000984044"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "w",
+      "actual": "|",
+      "aleph_id": "000985555"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000984025"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004899786"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001883986"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "001886771"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985598"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000985717"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000984097"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002496191"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "009574208"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "003033784"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001919814"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000986034"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000986266"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "001892287"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "q",
+      "actual": "|",
+      "aleph_id": "005430901"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000984044"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000985266"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "000985558"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "001874978"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "001836922"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "y",
+      "actual": "|",
+      "aleph_id": "002004457"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000984025"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000985564"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003117381"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "001872090"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "001964329"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001885053"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "001902216"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "002076726"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000984044"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002506871"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000984025"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000905033"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "013910271"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000867948"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "008914250"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "004936575"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "000841671"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "011052860"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "006528034"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "003186864"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "004322509"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000603824"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "003135309"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "015090854"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "004388620"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "004656650"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000867518"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000902885"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000841671"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000005967"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000347974"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000004"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000379075"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002367632"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000004"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000347864"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002367632"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000246709"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350308"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "002103719"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000355047"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001209602"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000350280"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000374636"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "001844960"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "002716868"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "005481891"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001870547"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000356925"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000988487"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000004"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004961006"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003131165"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003131442"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003130821"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "004962893"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "006532954"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002694284"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "003130741"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "004968781"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "003130654"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002146679"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002105092"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000842276"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000840827"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "x",
+      "actual": "|",
+      "aleph_id": "002352595"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841716"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "004507283"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004531825"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "010187162"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000855303"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "006616346"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "005467221"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "008103321"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "014064117"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "008950256"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000841297"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "001862157"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841297"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000842541"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "002403683"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002916829"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "002955767"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003817002"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000727003"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "008737556"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "002960933"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002146651"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000727003"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "002146631"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "001886829"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001967441"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000985267"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985656"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "001834634"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "004161291"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000985561"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "003085099"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000949850"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "001841105"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000985553"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000985258"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000985246"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000949839"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "002075383"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "004475420"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000985262"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "w",
+      "actual": "|",
+      "aleph_id": "000985595"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000985594"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001930009"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000985267"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985246"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000985656"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000949839"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002042101"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "008072394"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "003108429"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001934446"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000985650"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000949850"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000985553"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "q",
+      "actual": "|",
+      "aleph_id": "004896527"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000985262"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000986327"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "000985258"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000986215"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000985669"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "y",
+      "actual": "|",
+      "aleph_id": "000985561"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000985594"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000949850"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003326575"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "001888537"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "001964328"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001888539"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "001903191"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "002081773"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000985568"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002506866"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000949839"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "004701110"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000898946"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000867947"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "007830268"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "004964307"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "000848465"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "000898033"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "011052872"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000898312"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000363723"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "003133058"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000844897"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000898946"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000898921"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "003142974"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000898033"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000897571"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000844897"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000010"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000348670"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000003"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "001106319"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "012769811"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 30,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368423"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000003"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000347826"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "012769811"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 31,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "002368423"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000010"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000354487"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "002103702"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000844759"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "001032569"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000351142"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000354755"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "001843473"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "004396039"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "005481839"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001108591"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000351177"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000988494"
+    },
+    {
+      "library": "rsl01",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000003"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004638556"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "003131166"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003131438"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "003131127"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "004962898"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "008581222"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002694300"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "003130679"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "003131114"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "003398776"
+    },
+    {
+      "library": "rsl01",
+      "format": "CF",
+      "position": 26,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002146634"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "004336221"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "014051358"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000842035"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000840832"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 19,
+      "original": "x",
+      "actual": "|",
+      "aleph_id": "000853143"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841020"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "001858114"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "014688531"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004524799"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002797139"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000853006"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000864720"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "005406613"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "008734894"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "014064115"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "008950072"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000844299"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "004353209"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000841020"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000841403"
+    },
+    {
+      "library": "rsl01",
+      "format": "CR",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000864720"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000879946"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "000866008"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "003088345"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "005407451"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000734112"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "003156615"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "002961036"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 25,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "002996525"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000857535"
+    },
+    {
+      "library": "rsl01",
+      "format": "MP",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000734112"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "001874984"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "002016041"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000984303"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985550"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000985636"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "005399965"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "001841092"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "004266949"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001836926"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000984121"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000986242"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000985593"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000985265"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000890913"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "003021295"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002756708"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000985261"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "w",
+      "actual": "|",
+      "aleph_id": "000985596"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 18,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000985586"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "004899773"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001883987"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "001888382"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000985265"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000985550"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000890913"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "002367924"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "005445020"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "003355364"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "001939519"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000984121"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "o",
+      "actual": "|",
+      "aleph_id": "000985585"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "001895346"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "q",
+      "actual": "|",
+      "aleph_id": "004343909"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000985261"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "002035804"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "000984303"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000986380"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "000986242"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "y",
+      "actual": "|",
+      "aleph_id": "001841092"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 19,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000985586"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000984303"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "001989312"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "001841357"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "001914308"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "002043336"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "001904706"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000984121"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "002368927"
+    },
+    {
+      "library": "rsl01",
+      "format": "MU",
+      "position": 20,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000890913"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "005467193"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "012751334"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "013910279"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000867952"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000902632"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "006517149"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "001218764"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "004936820"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "000848476"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "005509000"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "006523146"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000635849"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "v",
+      "actual": "|",
+      "aleph_id": "003135097"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 33,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "015090646"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "003135097"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "004657071"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "l",
+      "actual": "|",
+      "aleph_id": "004638922"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000848476"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "003135696"
+    },
+    {
+      "library": "rsl01",
+      "format": "VM",
+      "position": 34,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000867952"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 29,
+      "original": "#",
+      "actual": "|",
+      "aleph_id": "000761079"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 29,
+      "original": "-",
+      "actual": "|",
+      "aleph_id": "000264510"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000001"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000000042"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 29,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000272040"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "#",
+      "actual": "|",
+      "aleph_id": "000760597"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "-",
+      "actual": "|",
+      "aleph_id": "000264510"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000001"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000087830"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000602510"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "001240372"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 30,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000087727"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "#",
+      "actual": "|",
+      "aleph_id": "000761079"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "-",
+      "actual": "|",
+      "aleph_id": "000264510"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000001"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000028313"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000272040"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "001383484"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 31,
+      "original": "y",
+      "actual": "|",
+      "aleph_id": "000269188"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000028304"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000264510"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "d",
+      "actual": "|",
+      "aleph_id": "000264642"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000588191"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "000293049"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000137069"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000285930"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000272040"
+    },
+    {
+      "library": "rsl03",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000001"
+    },
+    {
+      "library": "rsl03",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000702337"
+    },
+    {
+      "library": "rsl03",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000702337"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000001"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000033"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000005717"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000033"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000001501"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000000074"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000003401"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 33,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000005716"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "000005694"
+    },
+    {
+      "library": "rsl06",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000000044"
+    },
+    {
+      "library": "rsl06",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000006034"
+    },
+    {
+      "library": "rsl06",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000008381"
+    },
+    {
+      "library": "rsl06",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000008381"
+    },
+    {
+      "library": "rsl06",
+      "format": "VM",
+      "position": 33,
+      "original": "k",
+      "actual": "|",
+      "aleph_id": "000008101"
+    },
+    {
+      "library": "rsl06",
+      "format": "VM",
+      "position": 34,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000008101"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350127"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350145"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 30,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350127"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 30,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000354297"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350127"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 31,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350627"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350127"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350227"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000353277"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "h",
+      "actual": "|",
+      "aleph_id": "000363164"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "i",
+      "actual": "|",
+      "aleph_id": "000496804"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "000350133"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000363313"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000351736"
+    },
+    {
+      "library": "rsl07",
+      "format": "BK",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000352848"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000368727"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 19,
+      "original": "r",
+      "actual": "|",
+      "aleph_id": "000350291"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000354379"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 19,
+      "original": "x",
+      "actual": "|",
+      "aleph_id": "000356256"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 29,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350283"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 29,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000350327"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 33,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000350283"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 33,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000351982"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 34,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000350283"
+    },
+    {
+      "library": "rsl07",
+      "format": "CR",
+      "position": 34,
+      "original": "1",
+      "actual": "|",
+      "aleph_id": "000352695"
+    },
+    {
+      "library": "rsl07",
+      "format": "MP",
+      "position": 25,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000366567"
+    },
+    {
+      "library": "rsl07",
+      "format": "MP",
+      "position": 25,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "000462711"
+    },
+    {
+      "library": "rsl07",
+      "format": "MP",
+      "position": 25,
+      "original": "e",
+      "actual": "|",
+      "aleph_id": "000353710"
+    },
+    {
+      "library": "rsl07",
+      "format": "MP",
+      "position": 25,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000406552"
+    },
+    {
+      "library": "rsl07",
+      "format": "MP",
+      "position": 31,
+      "original": "0",
+      "actual": "|",
+      "aleph_id": "000353710"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000426227"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "f",
+      "actual": "|",
+      "aleph_id": "000461691"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "j",
+      "actual": "|",
+      "aleph_id": "000385201"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000386234"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000455715"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 18,
+      "original": "s",
+      "actual": "|",
+      "aleph_id": "000357297"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000457681"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000374922"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "m",
+      "actual": "|",
+      "aleph_id": "000461691"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "n",
+      "actual": "|",
+      "aleph_id": "000357297"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "p",
+      "actual": "|",
+      "aleph_id": "000457445"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "t",
+      "actual": "|",
+      "aleph_id": "000385618"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "u",
+      "actual": "|",
+      "aleph_id": "000386234"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 19,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000385201"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 20,
+      "original": "a",
+      "actual": "|",
+      "aleph_id": "000385201"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 20,
+      "original": "b",
+      "actual": "|",
+      "aleph_id": "000457445"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 20,
+      "original": "c",
+      "actual": "|",
+      "aleph_id": "000470607"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 20,
+      "original": "g",
+      "actual": "|",
+      "aleph_id": "000374922"
+    },
+    {
+      "library": "rsl07",
+      "format": "MU",
+      "position": 20,
+      "original": "z",
+      "actual": "|",
+      "aleph_id": "000357297"
+    }
+  ]
+}

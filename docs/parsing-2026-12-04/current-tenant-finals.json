@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-12-07T07:06:23.876018+00:00",
+  "finishedAt": "2026-12-07T07:16:20.312481+00:00",
+  "workers": 4,
+  "targets": "current tenants without suffix",
+  "initialRsl01Correction": {
+    "id": "3338fc01-dc7e-4c0f-8604-14d11c65d1cd",
+    "updated": 1
+  },
+  "status": "completed",
+  "jobs": [
+    {
+      "schema": "rsl01",
+      "shard": 0,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 3805154,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 91.78
+    },
+    {
+      "schema": "rsl01",
+      "shard": 1,
+      "status": "completed",
+      "updated": 1,
+      "before": {
+        "checked": 3809370,
+        "se": 0,
+        "invalid": 1
+      },
+      "elapsedSeconds": 596.43
+    },
+    {
+      "schema": "rsl01",
+      "shard": 2,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 3802674,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 91.78
+    },
+    {
+      "schema": "rsl01",
+      "shard": 3,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 3804043,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 92.54
+    },
+    {
+      "schema": "rsl02",
+      "shard": 0,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 0,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 0.07
+    },
+    {
+      "schema": "rsl03",
+      "shard": 0,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 1780888,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 28.44
+    },
+    {
+      "schema": "rsl06",
+      "shard": 0,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 145710,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 1.48
+    },
+    {
+      "schema": "rsl07",
+      "shard": 0,
+      "status": "completed",
+      "updated": 0,
+      "before": {
+        "checked": 106525,
+        "se": 0,
+        "invalid": 0
+      },
+      "elapsedSeconds": 1.09
+    }
+  ]
+}

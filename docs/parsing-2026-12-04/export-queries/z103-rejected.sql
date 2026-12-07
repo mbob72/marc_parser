@@ -1,0 +1,2 @@
+-- Только чтение. Единица: физические строки Z103
+SELECT CASE WHEN run_id='ffa56504-47a9-40fc-8d94-afed5c7534ec' THEN 'rsl01_z103.dat' ELSE 'rsl50_z103.dat' END file,rec_key key,'Z103_REC_KEY' key_name,rec_key_1,reasons,source_line,fragment,byte_offset,byte_length FROM import_04_12.relation_records WHERE run_id IN ('ffa56504-47a9-40fc-8d94-afed5c7534ec','33abed76-4cf5-452c-9b58-ee2f9e99125b') AND final AND disposition='rejected';
